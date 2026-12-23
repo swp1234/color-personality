@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-ad-serving="suspended-invalid-traffic-2026-09-03">
+<html lang="ko" data-ad-serving="suspended-invalid-traffic-2026-09-03" data-theme="light" data-dopabrain-theme="d" data-domain="persona" data-tone="c">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,13 +9,13 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Color Choice Mixer" data-i18n="meta.og_title">
   <meta property="og:description" content="A transparent seven-choice color-mixing activity." data-i18n="meta.og_description">
-  <meta property="og:image" content="https://dopabrain.com/color-personality/icon-512.svg">
+  <meta property="og:image" content="https://dopabrain.com/portal/img/og/color-personality.png">
   <meta property="og:url" content="https://dopabrain.com/color-personality/">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Color Choice Mixer" data-i18n="meta.twitter_title">
   <meta name="twitter:description" content="A transparent seven-choice color-mixing activity." data-i18n="meta.twitter_description">
-  <meta name="twitter:image" content="https://dopabrain.com/color-personality/icon-512.svg">
+  <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/color-personality.png">
   <link rel="canonical" href="https://dopabrain.com/color-personality/">
   <link rel="alternate" hreflang="ko" href="https://dopabrain.com/color-personality/">
   <link rel="alternate" hreflang="en" href="https://dopabrain.com/color-personality/?lang=en">
@@ -37,8 +37,10 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.svg">
-  <meta name="theme-color" content="#8b5cf6">
+  <meta name="theme-color" content="#8FD3FF">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
+  <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body>
   <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to main</a>
@@ -57,8 +59,8 @@
       </div>
     </div>
 
-    <section id="intro-screen" class="screen active">
-      <div class="hero-disc" aria-hidden="true"><span></span></div>
+    <section id="intro-screen" class="screen active dx-intro">
+      <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/persona/color-personality.svg" alt="" width="240" height="180"></div>
       <h1 data-i18n="intro.title">Color Choice Mixer</h1>
       <p class="lead" data-i18n="intro.subtitle">Mix seven color choices and see the count</p>
       <div class="steps"><p data-i18n="intro.step1">Choose three spectrum colors</p><p data-i18n="intro.step2">Choose four palettes</p><p data-i18n="intro.step3">Review every point</p></div>
@@ -96,7 +98,7 @@
       <p id="result-tagline" class="lead"></p>
       <div class="score-card"><h2 data-i18n="result.score_heading">All seven points</h2><div id="score-breakdown"></div></div>
       <div class="trust result-trust"><p data-i18n="result.method">Each spectrum choice adds one point to the nearest named hue; low-saturation choices count as white. Each palette displays the color that receives one point. The highest count is shown; ties use the listed color order.</p><p data-i18n="result.boundary">This is a summary of seven choices, not a personality test or a claim about behavior, mood, compatibility, or ability.</p></div>
-      <a id="next-action" class="btn primary" href="/portal/blog/ko/what-your-favorite-color-says-about-you.html?source=color_personality_result" data-i18n="button.next">Read the evidence-aware color guide</a>
+      <a id="next-action" class="btn primary" href="/color-personality/?source=color_personality_result&amp;lang=ko" >성격 색상 테스트 →</a>
       <div class="related"><h2 data-i18n="result.moreTests">Try another reflection</h2><div class="related-grid"><a class="related-card" data-related-slug="animal-personality" href="/animal-personality/"><span>&#128062;</span><span data-i18n="related.animal">Animal choice activity</span></a><a class="related-card" data-related-slug="brain-type" href="/brain-type/"><span>&#129504;</span><span data-i18n="related.brain">Decision-style quiz</span></a></div></div>
       <button id="share-page" class="btn secondary" data-i18n="button.share">Share this activity</button>
       <p id="share-status" class="status" role="status" aria-live="polite"></p>
