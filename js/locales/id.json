@@ -89,5 +89,10 @@
   },
   "game": {
     "back": "Beranda DopaBrain"
+  },
+  "help": {
+    "title": "Cara membaca tujuh poin",
+    "p1": "Tiga poin berasal dari spektrum dan empat dari palet. Jika satu warna mendapat empat poin atau lebih, warna itu menang di sebagian besar pilihan. Jika merata, jawaban Anda berubah sesuai pertanyaan, dan itu sama wajarnya.",
+    "p2": "Selera warna bergantung pada suasana: cahaya, layar, pakaian yang dikenakan. Ulangi di hari lain dan bandingkan. Warna yang terus muncul bisa jadi titik awal untuk kamar, presentasi, atau hadiah."
   }
 }

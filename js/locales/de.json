@@ -89,5 +89,10 @@
   },
   "game": {
     "back": "DopaBrain Startseite"
+  },
+  "help": {
+    "title": "So liest du die sieben Punkte",
+    "p1": "Drei Punkte kommen aus dem Farbspektrum, vier aus den Paletten. Vier oder mehr Punkte bedeuten, dass eine Farbe die meisten Entscheidungen gewonnen hat. Eine gleichmäßige Verteilung heißt, dass deine Wahl von der Frage abhing, und das ist genauso normal.",
+    "p2": "Farbgeschmack hängt vom Moment ab: vom Licht, vom Bildschirm, von der Kleidung. Wiederhole es an einem anderen Tag und vergleiche. Eine Farbe, die immer wiederkehrt, eignet sich als Ausgangspunkt für ein Zimmer, eine Präsentation oder ein Geschenk."
   }
 }

@@ -89,5 +89,10 @@
   },
   "game": {
     "back": "Pagina Inicial DopaBrain"
+  },
+  "help": {
+    "title": "Como ler os sete pontos",
+    "p1": "Três pontos vêm do espectro e quatro das paletas. Quatro ou mais em uma cor significa que ela ganhou a maioria das escolhas. Pontos bem divididos mostram que a resposta mudou com a pergunta, o que também é normal.",
+    "p2": "O gosto por cores depende do momento: a luz, a tela, a roupa do dia. Repita outro dia e compare. Uma cor que sempre volta é um bom ponto de partida para um quarto, uma apresentação ou um presente."
   }
 }

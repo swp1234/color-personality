@@ -89,5 +89,10 @@
   },
   "game": {
     "back": "Accueil DopaBrain"
+  },
+  "help": {
+    "title": "Comment lire les sept points",
+    "p1": "Trois points viennent du spectre et quatre des palettes. Quatre points ou plus pour une couleur signifie qu’elle a remporté la majorité de vos choix. Une répartition égale montre que vos réponses ont varié selon la question, ce qui est tout aussi normal.",
+    "p2": "Le goût des couleurs dépend du moment : lumière, écran, vêtements. Recommencez un autre jour et comparez. Une couleur qui revient sans cesse fait un bon point de départ pour une pièce, une présentation ou un cadeau."
   }
 }

@@ -89,5 +89,10 @@
   },
   "game": {
     "back": "DopaBrain Ana Sayfa"
+  },
+  "help": {
+    "title": "Yedi puan nasıl okunur",
+    "p1": "Üç puan spektrumdan, dört puan paletlerden gelir. Bir renk dört ya da daha fazla puan aldıysa seçimlerinizin çoğunu o kazanmıştır. Eşit dağılım, yanıtın soruya göre değiştiğini gösterir ve bu da olağandır.",
+    "p2": "Renk zevki o ana bağlıdır: ışık, ekran, üzerinizdeki kıyafet. Başka bir gün tekrarlayıp karşılaştırın. Sürekli geri gelen renk; oda, sunum ya da hediye için iyi bir başlangıç olabilir."
   }
 }

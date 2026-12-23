@@ -89,5 +89,10 @@
   },
   "game": {
     "back": "Inicio DopaBrain"
+  },
+  "help": {
+    "title": "Cómo leer los siete puntos",
+    "p1": "Tres puntos vienen del espectro y cuatro de las paletas. Si un color reúne cuatro o más, se llevó la mayoría de tus elecciones. Un reparto parejo significa que cambiaste según la pregunta, algo igual de normal.",
+    "p2": "El gusto por un color depende del momento: la luz, la pantalla, lo que llevas puesto. Repítelo otro día y compara. Un color que vuelve una y otra vez es un buen punto de partida para una habitación, una presentación o un regalo."
   }
 }
