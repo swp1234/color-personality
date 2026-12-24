@@ -16,7 +16,7 @@
     "subtitle": "Misture sete escolhas e veja a contagem",
     "step1": "Escolha três cores do espectro",
     "step2": "Escolha quatro paletas",
-    "step3": "Veja todos os pontos",
+    "step3": "Veja sua paleta e a leitura dela",
     "time_estimate": "Cerca de 1 minuto",
     "boundary": "Esta atividade autoral resume apenas estas escolhas. Não mede personalidade, emoção, compatibilidade ou saúde."
   },
@@ -63,9 +63,8 @@
   "result": {
     "your_color": "Rótulo de cor mais escolhido",
     "score_heading": "Os sete pontos",
-    "method": "Cada escolha do espectro soma um ponto ao tom mais próximo; baixa saturação conta como branco. Cada paleta mostra a cor que recebe um ponto. A maior pontuação aparece; empates usam a ordem listada.",
+    "method": "Cada escolha do espectro soma um ponto ao tom mais próximo; baixa saturação conta como branco. Cada paleta mostra a cor que recebe um ponto. A maior pontuação aparece; em caso de empate, todas as cores empatadas aparecem juntas.",
     "boundary": "É um resumo de sete escolhas, não um teste de personalidade ou afirmação sobre comportamento, humor, compatibilidade ou capacidade.",
-    "most_points": "{color} recebeu mais pontos",
     "moreTests": "Outra reflexão"
   },
   "colors": {
@@ -92,7 +91,210 @@
   },
   "help": {
     "title": "Como ler os sete pontos",
-    "p1": "Três pontos vêm do espectro e quatro das paletas. Quatro ou mais em uma cor significa que ela ganhou a maioria das escolhas. Pontos bem divididos mostram que a resposta mudou com a pergunta, o que também é normal.",
+    "p1": "Três pontos vêm do espectro e quatro das paletas. Cada faixa tem cores diferentes, então uma cor chega no máximo a três pontos. Três significa que ela voltou várias vezes. Pontos bem divididos mostram que a resposta mudou com a pergunta, o que também é normal.",
     "p2": "O gosto por cores depende do momento: a luz, a tela, a roupa do dia. Repita outro dia e compare. Uma cor que sempre volta é um bom ponto de partida para um quarto, uma apresentação ou um presente."
+  },
+  "reading": {
+    "ui": {
+      "morning": "Energia matinal",
+      "haven": "Zona de conforto",
+      "ambition": "Ambição",
+      "board": "As três cores que você escolheu",
+      "hint": "Toque em um código de cor para copiar",
+      "copy": "Copiar código da cor",
+      "copied": "Código da cor copiado",
+      "copy_fail": "Não foi possível copiar. Toque e segure o código para copiar.",
+      "save": "Salvar a paleta como imagem",
+      "saved": "Imagem salva",
+      "save_fail": "Não foi possível salvar a imagem",
+      "why": "Suas três cores, uma a uma",
+      "relation": "Como as três se relacionam",
+      "brightness": "Luminosidade",
+      "vividness": "Intensidade",
+      "temperature": "Temperatura",
+      "warm": "Quente",
+      "cool": "Fria",
+      "between": "Intermediária",
+      "strip_note": "A faixa da manhã só tinha cores quentes e a de conforto era quase toda fria, então essa diferença já vinha pronta. Na temperatura, repare apenas na cor da ambição.",
+      "palettes": "Para onde vão as quatro paletas",
+      "use": "Como usar esta mistura",
+      "outfit": "Roupas",
+      "room": "Quarto",
+      "slides": "Slides",
+      "background": "Fundo",
+      "text": "Texto",
+      "contrast": "Contraste do texto",
+      "sample": "Assim dá para ler bem até um texto longo",
+      "companion": "Uma cor para acompanhar",
+      "today": "Para tentar hoje",
+      "values": "Luminosidade e intensidade são valores OKLCH calculados a partir dos seus códigos e convertidos para uma escala de 0 a 100. O contraste usa a fórmula de acessibilidade da web, e só são sugeridos pares acima de 4,5:1.",
+      "all_different": "Todas diferentes"
+    },
+    "name": {
+      "red": {
+        "light": "Coral claro",
+        "clear": "Vermelho vivo",
+        "deep": "Vermelho tijolo"
+      },
+      "orange": {
+        "light": "Damasco",
+        "clear": "Laranja",
+        "deep": "Caramelo"
+      },
+      "amber": {
+        "light": "Mel claro",
+        "clear": "Âmbar",
+        "deep": "Ocre"
+      },
+      "yellow": {
+        "light": "Creme de limão",
+        "clear": "Amarelo",
+        "deep": "Mostarda"
+      },
+      "lime": {
+        "light": "Lima claro",
+        "clear": "Verde-limão",
+        "deep": "Verde-oliva"
+      },
+      "green": {
+        "light": "Verde claro",
+        "clear": "Verde",
+        "deep": "Verde-floresta"
+      },
+      "teal": {
+        "light": "Menta",
+        "clear": "Turquesa",
+        "deep": "Turquesa escuro"
+      },
+      "sky": {
+        "light": "Azul-celeste claro",
+        "clear": "Azul-celeste",
+        "deep": "Azul-oceano"
+      },
+      "blue": {
+        "light": "Azul claro",
+        "clear": "Azul",
+        "deep": "Azul-marinho"
+      },
+      "purple": {
+        "light": "Lavanda",
+        "clear": "Roxo",
+        "deep": "Berinjela"
+      },
+      "pink": {
+        "light": "Rosa claro",
+        "clear": "Rosa forte",
+        "deep": "Ameixa"
+      }
+    },
+    "morning": {
+      "red": "Você parou nos vermelhos, a ponta mais forte da faixa. Combina mais com uma manhã que começa de uma vez do que com uma que esquenta aos poucos.",
+      "orange": "Você parou nos laranjas, entre o impulso do vermelho e a luz do amarelo. Parece uma manhã que já esquentou um pouco.",
+      "yellow": "Você parou nos amarelos, a parte mais próxima da luz do sol. A claridade veio à cabeça antes da força."
+    },
+    "haven": {
+      "green": "Você parou nos verdes. Está mais perto de plantas e sombra do que de água ou céu noturno.",
+      "blue": "Você parou nos azuis. Está mais perto de lugares abertos, como água e céu, do que de uma floresta.",
+      "purple": "Você foi até o roxo, a ponta final da faixa de conforto. Lembra um quarto em meia-luz depois do pôr do sol."
+    },
+    "ambition": {
+      "red": "Você escolheu entre os vermelhos. Combina mais com algo que quer tocar agora do que com um plano distante.",
+      "orange": "Você escolheu entre os laranjas. Combina mais com algo que anda junto com outras pessoas do que com um esforço solitário.",
+      "yellow": "Você escolheu entre os amarelos. Combina mais com algo que quer que vejam do que com uma conquista silenciosa.",
+      "green": "Você escolheu entre os verdes. Combina mais com algo que se acompanha crescer do que com algo que termina de uma vez.",
+      "blue": "Você escolheu entre os azuis. Combina mais com algo construído com visão longa do que com uma corrida curta.",
+      "purple": "Você escolheu entre os roxos. Combina mais com algo que os outros ainda estranham do que com uma meta que todos conhecem.",
+      "pink": "Você escolheu entre os rosas. Combina mais com algo que começou por gosto do que com uma obrigação."
+    },
+    "morning_tone": {
+      "light": "Tem bastante branco. Se fosse som, seria um despertador baixinho.",
+      "clear": "Quase não tem branco nem preto, então é uma cor que desperta de uma vez.",
+      "deep": "Você desceu até a parte escura, mais perto da hora antes do amanhecer ou de um café forte."
+    },
+    "haven_tone": {
+      "light": "Você escolheu um tom claro, como um canto onde entra muita luz.",
+      "clear": "Você escolheu um tom nítido: até o lugar de descanso tem uma cor definida.",
+      "deep": "Você escolheu um tom profundo, como um canto com a luz baixa."
+    },
+    "ambition_tone": {
+      "light": "Você escolheu um tom claro, que parece um desejo ainda guardado em silêncio.",
+      "clear": "Você escolheu um tom nítido, que parece um desejo que daria para dizer em voz alta.",
+      "deep": "Você escolheu um tom profundo, que parece um desejo guardado há bastante tempo."
+    },
+    "count": {
+      "lead3": "Três das suas sete escolhas caíram nesta cor. É a maior pontuação que uma cor pode alcançar.",
+      "lead3_2": "Esta cor lidera com três, e outra vem logo atrás com duas. Duas cores levaram este resultado, não uma.",
+      "lead2": "Só esta cor apareceu duas vezes; as outras, uma vez cada. Ela lidera por muito pouco.",
+      "tie2": "Duas cores empataram com dois pontos cada. Não escolhemos uma só: é uma mistura.",
+      "tie3": "Três cores empataram com dois pontos cada. O mais certo é ler como uma mistura das três.",
+      "all": "Suas sete escolhas foram para sete cores diferentes. Nenhuma ficou na frente."
+    },
+    "match": {
+      "strong_bold": "As três cores que você escolheu são intensas, e as paletas também foram mais para o lado forte. As duas formas de escolher apontam para o mesmo lado.",
+      "strong_calm": "As três cores que você escolheu são intensas, mas as paletas foram mais para o lado calmo. Uma cor sozinha pode ser forte; quando há várias juntas, você quis calma.",
+      "mid_bold": "As três cores que você escolheu têm intensidade média, mas as paletas foram mais para o lado forte. Você ousou mais diante de um conjunto pronto do que escolhendo por conta própria.",
+      "mid_calm": "As três cores que você escolheu têm intensidade média, e as paletas foram mais para o lado calmo. Tudo se reúne no lado que não grita.",
+      "soft_bold": "As três cores que você escolheu são suaves, mas as paletas foram mais para o lado forte. As duas formas de escolher apontam para lados opostos.",
+      "soft_calm": "As três cores que você escolheu são suaves, e as paletas também foram mais para o lado calmo. As duas formas de escolher ficam no lado sereno."
+    },
+    "palette": {
+      "ccc": "“Noite Tranquila”, “Clareza Ordenada” e “Lago Sereno”: nas três vezes, o lado calmo. Entre essas três respostas, nenhuma destoa.",
+      "ccb": "Você passou por “Noite Tranquila” e “Clareza Ordenada” e depois escolheu “Chama Ardente”. É como pôr um único objeto vermelho sobre um fundo cinza.",
+      "cbc": "“Inspiração Livre” fica entre “Noite Tranquila” e “Lago Sereno”. Um caminho calmo, com espaço para misturar várias cores.",
+      "cbb": "Você começou com “Noite Tranquila” e seguiu com “Inspiração Livre” e “Chama Ardente”. São cores fortes sobre uma base escura.",
+      "bcc": "Depois de “Festival Vibrante”, você passou para “Clareza Ordenada” e “Lago Sereno”. Uma explosão de cor já bastou.",
+      "bcb": "Você pôs “Clareza Ordenada” entre “Festival Vibrante” e “Chama Ardente”. Cores fortes, mas com um espaço em branco ao lado.",
+      "bbc": "Você foi por “Festival Vibrante” e “Inspiração Livre” e parou em “Lago Sereno”. Essa paleta toda verde é a sua única resposta calma aqui.",
+      "bbb": "“Festival Vibrante”, “Inspiração Livre” e “Chama Ardente”: nas três vezes, o lado forte. Entre essas três respostas não há nenhuma pausa."
+    },
+    "last": {
+      "left": "Você terminou com “Sol Radiante”. Ele fica só no amarelo, então o final é claro e simples.",
+      "right": "Você terminou com “Cosmos Profundo”. Vai do magenta escuro ao rosa claro, então o final tem um grande salto do escuro para o claro."
+    },
+    "light": {
+      "close": "As três têm luminosidade parecida. Lado a lado elas se misturam com suavidade, mas são fracas como texto e fundo.",
+      "mh": "A manhã é a mais clara e a zona de conforto a mais escura. Você começa com luz e descansa com a lâmpada baixa.",
+      "ma": "A manhã é a mais clara e a ambição a mais escura. Um começo leve, com o peso no que você quer.",
+      "hm": "A zona de conforto é a mais clara e a manhã a mais escura. Você deu mais luz ao lugar onde descansa.",
+      "ha": "A zona de conforto é a mais clara e a ambição a mais escura. A luz separa bem o descanso e o desejo.",
+      "am": "A ambição é a mais clara e a manhã a mais escura. A mistura começa no escuro e clareia em direção ao que você quer.",
+      "ah": "A ambição é a mais clara e a zona de conforto a mais escura. A luz baixa para o descanso e acende sobre o que você quer."
+    },
+    "vivid": {
+      "close": "As duas cores mais intensas estão quase iguais, então nenhuma se destaca sozinha.",
+      "m": "A cor da manhã é a mais intensa das três. Lado a lado, o olhar vai primeiro para ela.",
+      "h": "A cor da zona de conforto é a mais intensa das três. É uma mistura pouco comum, que desenha o descanso com mais nitidez.",
+      "a": "A cor da ambição é a mais intensa das três. Lado a lado, o que você quer aparece primeiro."
+    },
+    "position": {
+      "m": "A cor da ambição está mais perto da manhã do que da zona de conforto. Você pintou o que quer com uma cor parecida com a que abre o dia.",
+      "h": "A cor da ambição está mais perto da zona de conforto do que da manhã. Você pintou o que quer com uma cor parecida com a do descanso.",
+      "middle": "A cor da ambição está quase à mesma distância da manhã e da zona de conforto. Ela não toma partido: liga as duas.",
+      "far": "A cor da ambição está longe da manhã e também da zona de conforto. Você colocou o que quer em um lugar à parte."
+    },
+    "tip": {
+      "m": "Coloque uma coisa que quer fazer logo depois da rotina da manhã e marque as duas com cores parecidas no calendário. São cores próximas, então vão parecer um bloco só.",
+      "h": "Deixe um único objeto da cor da ambição no lugar onde você descansa. Ela é próxima da sua cor de conforto e vai combinar sem brigar.",
+      "middle": "Escreva uma coisa que quer fazer em um bilhete da cor da ambição e cole onde dê para ver de manhã e na hora de descansar. Ela liga as duas cores, então combina com os dois lugares.",
+      "far": "Marque com a cor da ambição só uma tarefa que não quer esquecer. Ela está longe das outras duas, então vai saltar aos olhos."
+    },
+    "outfit": {
+      "warm": "Sua cor mais intensa é quente. Mesmo em lugares pequenos, como meias, um lenço ou a alça da bolsa, ela aparece primeiro.",
+      "cool": "Sua cor mais intensa não é quente. Use em algo um pouco maior, como uma camisa ou um tricô, e deixe o resto neutro.",
+      "even": "Duas das suas cores têm quase a mesma força. Vista uma e deixe a outra para um acessório."
+    },
+    "room": {
+      "light": "Sua cor mais suave é clara. Não cansa nem em áreas grandes, como cortinas ou roupa de cama.",
+      "clear": "Até a sua cor mais suave é bem marcada. Uma almofada ou um tapete será mais confortável do que uma parede inteira.",
+      "deep": "Sua cor mais suave é profunda. Use em uma só superfície, como o fundo da estante ou uma parede, para dar profundidade."
+    },
+    "slides": {
+      "own": "Duas das suas cores funcionam como estão, uma no fundo e outra no texto, até em parágrafos.",
+      "adjusted": "Suas cores são próximas demais para um texto nítido. Por isso uma ficou no fundo, e o texto manteve a mesma família, mudando só a luminosidade."
+    },
+    "companion": {
+      "dark": "Suas três cores são mais claras, então a parceira é escura. Ela vem do lado que mais falta na sua mistura.",
+      "light": "Suas três cores são mais profundas, então a parceira é clara. Ela vem do lado que mais falta na sua mistura."
+    }
   }
 }

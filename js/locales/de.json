@@ -16,7 +16,7 @@
     "subtitle": "Sieben Farbwahlen mischen und zählen",
     "step1": "Drei Spektrumfarben wählen",
     "step2": "Vier Paletten wählen",
-    "step3": "Alle Punkte ansehen",
+    "step3": "Deine Palette und ihre Deutung ansehen",
     "time_estimate": "Etwa 1 Minute",
     "boundary": "Diese selbst erstellte Aktivität fasst nur diese Auswahl zusammen. Sie misst weder Persönlichkeit, Gefühle, Kompatibilität noch Gesundheit."
   },
@@ -63,9 +63,8 @@
   "result": {
     "your_color": "Am häufigsten gewähltes Farblabel",
     "score_heading": "Alle sieben Punkte",
-    "method": "Jede Spektrumwahl gibt dem nächsten Farbton einen Punkt; geringe Sättigung zählt als Weiß. Jede Palette zeigt die Farbe, die einen Punkt erhält. Der Höchstwert wird gezeigt; Gleichstände folgen der Liste.",
+    "method": "Jede Spektrumwahl gibt dem nächsten Farbton einen Punkt; geringe Sättigung zählt als Weiß. Jede Palette zeigt die Farbe, die einen Punkt erhält. Der Höchstwert wird gezeigt; bei Gleichstand erscheinen alle gleichauf liegenden Farben zusammen.",
     "boundary": "Dies ist eine Zusammenfassung von sieben Wahlen, kein Persönlichkeitstest und keine Aussage über Verhalten, Stimmung, Kompatibilität oder Fähigkeit.",
-    "most_points": "{color} erhielt die meisten Punkte",
     "moreTests": "Andere Reflexion"
   },
   "colors": {
@@ -92,7 +91,210 @@
   },
   "help": {
     "title": "So liest du die sieben Punkte",
-    "p1": "Drei Punkte kommen aus dem Farbspektrum, vier aus den Paletten. Vier oder mehr Punkte bedeuten, dass eine Farbe die meisten Entscheidungen gewonnen hat. Eine gleichmäßige Verteilung heißt, dass deine Wahl von der Frage abhing, und das ist genauso normal.",
+    "p1": "Drei Punkte kommen aus dem Farbspektrum, vier aus den Paletten. Jeder Streifen enthält andere Farben, darum kann eine Farbe höchstens drei Punkte erreichen. Drei Punkte heißen, dass diese Farbe immer wieder zurückkam. Eine gleichmäßige Verteilung heißt, dass deine Wahl von der Frage abhing, und das ist genauso normal.",
     "p2": "Farbgeschmack hängt vom Moment ab: vom Licht, vom Bildschirm, von der Kleidung. Wiederhole es an einem anderen Tag und vergleiche. Eine Farbe, die immer wiederkehrt, eignet sich als Ausgangspunkt für ein Zimmer, eine Präsentation oder ein Geschenk."
+  },
+  "reading": {
+    "ui": {
+      "morning": "Morgenenergie",
+      "haven": "Komfortzone",
+      "ambition": "Ehrgeiz",
+      "board": "Deine drei gewählten Farben",
+      "hint": "Tippe auf einen Farbcode, um ihn zu kopieren",
+      "copy": "Farbcode kopieren",
+      "copied": "Farbcode kopiert",
+      "copy_fail": "Kopieren hat nicht geklappt. Halte den Code gedrückt, um ihn selbst zu kopieren.",
+      "save": "Palette als Bild speichern",
+      "saved": "Bild gespeichert",
+      "save_fail": "Das Bild konnte nicht gespeichert werden",
+      "why": "Deine drei Farben, eine nach der anderen",
+      "relation": "Wie die drei zueinander stehen",
+      "brightness": "Helligkeit",
+      "vividness": "Leuchtkraft",
+      "temperature": "Temperatur",
+      "warm": "Warm",
+      "cool": "Kühl",
+      "between": "Dazwischen",
+      "strip_note": "Im Morgenstreifen gab es nur warme Farben, im Komfortstreifen fast nur kühle. Dieser Unterschied war also vorgegeben. Achte bei der Temperatur nur auf die Farbe deines Ehrgeizes.",
+      "palettes": "Wohin deine vier Paletten zeigen",
+      "use": "So kannst du die Mischung nutzen",
+      "outfit": "Kleidung",
+      "room": "Zimmer",
+      "slides": "Folien",
+      "background": "Hintergrund",
+      "text": "Schrift",
+      "contrast": "Schriftkontrast",
+      "sample": "So liest sich auch ein längerer Text gut",
+      "companion": "Eine Farbe, die dazu passt",
+      "today": "Probier das heute",
+      "values": "Helligkeit und Leuchtkraft sind OKLCH-Werte, die aus deinen Farbcodes berechnet und auf 0 bis 100 umgerechnet werden. Der Schriftkontrast folgt der Formel für barrierefreie Websites, und empfohlen werden nur Paare über 4,5:1.",
+      "all_different": "Alle verschieden"
+    },
+    "name": {
+      "red": {
+        "light": "Helles Koralle",
+        "clear": "Leuchtendes Rot",
+        "deep": "Ziegelrot"
+      },
+      "orange": {
+        "light": "Aprikose",
+        "clear": "Orange",
+        "deep": "Karamell"
+      },
+      "amber": {
+        "light": "Helles Honiggelb",
+        "clear": "Bernstein",
+        "deep": "Ocker"
+      },
+      "yellow": {
+        "light": "Zitronencreme",
+        "clear": "Gelb",
+        "deep": "Senfgelb"
+      },
+      "lime": {
+        "light": "Helles Limettengrün",
+        "clear": "Limettengrün",
+        "deep": "Olivgrün"
+      },
+      "green": {
+        "light": "Helles Grün",
+        "clear": "Grün",
+        "deep": "Waldgrün"
+      },
+      "teal": {
+        "light": "Mint",
+        "clear": "Türkis",
+        "deep": "Dunkles Türkis"
+      },
+      "sky": {
+        "light": "Blasses Himmelblau",
+        "clear": "Himmelblau",
+        "deep": "Ozeanblau"
+      },
+      "blue": {
+        "light": "Helles Blau",
+        "clear": "Blau",
+        "deep": "Marineblau"
+      },
+      "purple": {
+        "light": "Lavendel",
+        "clear": "Violett",
+        "deep": "Aubergine"
+      },
+      "pink": {
+        "light": "Zartes Rosa",
+        "clear": "Kräftiges Pink",
+        "deep": "Pflaume"
+      }
+    },
+    "morning": {
+      "red": "Du bist bei den Rottönen stehen geblieben, am stärksten Ende des Streifens. Das passt eher zu einem Morgen, der sofort losgeht, als zu einem, der langsam warm wird.",
+      "orange": "Du bist bei den Orangetönen stehen geblieben, zwischen der Kraft von Rot und dem Licht von Gelb. Das erinnert an einen Morgen, der schon etwas warm geworden ist.",
+      "yellow": "Du bist bei den Gelbtönen stehen geblieben, am nächsten am Sonnenlicht. Helligkeit kam dir vor Kraft in den Sinn."
+    },
+    "haven": {
+      "green": "Du bist bei den Grüntönen stehen geblieben. Das liegt näher an Pflanzen und Schatten als an Wasser oder Nachthimmel.",
+      "blue": "Du bist bei den Blautönen stehen geblieben. Das liegt näher an offenen Orten wie Wasser und Himmel als an einem Wald.",
+      "purple": "Du bist bis zum Violett gegangen, ans Ende des Komfortstreifens. Das liegt nah an einem dämmrigen Zimmer nach Sonnenuntergang."
+    },
+    "ambition": {
+      "red": "Du hast aus den Rottönen gewählt. Das passt eher zu etwas, das du jetzt anschieben willst, als zu einem fernen Plan.",
+      "orange": "Du hast aus den Orangetönen gewählt. Das passt eher zu etwas, das man mit anderen voranbringt, als zu einem Alleingang.",
+      "yellow": "Du hast aus den Gelbtönen gewählt. Das passt eher zu etwas, das andere sehen sollen, als zu einem stillen Erfolg.",
+      "green": "Du hast aus den Grüntönen gewählt. Das passt eher zu etwas, dem man beim Wachsen zusieht, als zu etwas, das auf einmal fertig ist.",
+      "blue": "Du hast aus den Blautönen gewählt. Das passt eher zu etwas, das mit Weitblick entsteht, als zu einem kurzen Sprint.",
+      "purple": "Du hast aus den Violetttönen gewählt. Das passt eher zu etwas, das andere noch ungewohnt finden, als zu einem Ziel, das jeder kennt.",
+      "pink": "Du hast aus den Rosatönen gewählt. Das passt eher zu etwas, das du aus Freude begonnen hast, als zu einer Pflicht."
+    },
+    "morning_tone": {
+      "light": "Es steckt viel Weiß darin. Als Geräusch wäre es ein leiser Wecker.",
+      "clear": "Es steckt wenig Weiß und wenig Schwarz darin, also eine Farbe, die sofort wach macht.",
+      "deep": "Du bist in den dunklen Teil gegangen, näher an der Stunde vor Sonnenaufgang oder an starkem Kaffee."
+    },
+    "haven_tone": {
+      "light": "Du hast den Ton hell gewählt, wie eine Ecke mit viel Tageslicht.",
+      "clear": "Du hast den Ton klar gewählt: Sogar dein Ruheort soll eine deutliche Farbe haben.",
+      "deep": "Du hast den Ton tief gewählt, wie eine Ecke mit gedimmtem Licht."
+    },
+    "ambition_tone": {
+      "light": "Du hast den Ton hell gewählt. Er wirkt wie ein Wunsch, den man noch still für sich behält.",
+      "clear": "Du hast den Ton klar gewählt. Er wirkt wie ein Wunsch, den man auch laut sagen kann.",
+      "deep": "Du hast den Ton tief gewählt. Er wirkt wie ein Wunsch, den man schon lange mit sich trägt."
+    },
+    "count": {
+      "lead3": "Drei deiner sieben Entscheidungen fielen auf diese Farbe. Mehr Punkte kann eine Farbe nicht bekommen.",
+      "lead3_2": "Diese Farbe führt mit drei Punkten, eine andere liegt mit zwei direkt dahinter. Zwei Farben tragen das Ergebnis, nicht eine.",
+      "lead2": "Nur diese Farbe kam zweimal vor, alle anderen je einmal. Sie liegt nur ganz knapp vorn.",
+      "tie2": "Zwei Farben liegen mit je zwei Punkten gleichauf. Wir haben keine davon vorgezogen und lesen es als Mischung.",
+      "tie3": "Drei Farben liegen mit je zwei Punkten gleichauf. Das ist eher eine Mischung aus dreien als eine einzelne Farbe.",
+      "all": "Deine sieben Entscheidungen gingen an sieben verschiedene Farben. Keine liegt vorn."
+    },
+    "match": {
+      "strong_bold": "Deine drei Farben sind leuchtend, und auch bei den Paletten hast du öfter die kräftige Seite genommen. Beide Arten zu wählen zeigen in dieselbe Richtung.",
+      "strong_calm": "Deine drei Farben sind leuchtend, bei den Paletten hast du aber öfter die ruhige Seite genommen. Eine einzelne Farbe darf laut sein, zusammen sollen sie ruhig bleiben.",
+      "mid_bold": "Deine drei Farben liegen bei der Leuchtkraft in der Mitte, bei den Paletten hast du aber öfter die kräftige Seite genommen. Vor einer fertigen Kombination warst du mutiger als beim eigenen Aussuchen.",
+      "mid_calm": "Deine drei Farben liegen bei der Leuchtkraft in der Mitte, und bei den Paletten hast du öfter die ruhige Seite genommen. Alles sammelt sich dort, wo nichts schreit.",
+      "soft_bold": "Deine drei Farben sind gedämpft, bei den Paletten hast du aber öfter die kräftige Seite genommen. Die beiden Arten zu wählen zeigen in entgegengesetzte Richtungen.",
+      "soft_calm": "Deine drei Farben sind gedämpft, und auch bei den Paletten hast du öfter die ruhige Seite genommen. Beide Arten zu wählen landen auf der stillen Seite."
+    },
+    "palette": {
+      "ccc": "„Stille Nacht“, „Geordnete Klarheit“ und „Stiller See“: dreimal die ruhige Seite. Von diesen drei Antworten sticht keine heraus.",
+      "ccb": "Nach „Stille Nacht“ und „Geordnete Klarheit“ hast du „Brennende Flamme“ genommen. Das ist wie ein einzelner roter Gegenstand vor grauem Hintergrund.",
+      "cbc": "„Freie Inspiration“ steht zwischen „Stille Nacht“ und „Stiller See“. Ein ruhiger Weg, der Platz für eine bunte Mischung lässt.",
+      "cbb": "Du hast mit „Stille Nacht“ begonnen, dann kamen „Freie Inspiration“ und „Brennende Flamme“. Das sind kräftige Farben auf dunklem Grund.",
+      "bcc": "Nach „Lebhaftes Festival“ bist du zu „Geordnete Klarheit“ und „Stiller See“ gewechselt. Einmal bunt war genug.",
+      "bcb": "Zwischen „Lebhaftes Festival“ und „Brennende Flamme“ hast du „Geordnete Klarheit“ gewählt. Kräftige Farben, aber daneben bleibt etwas Weiß frei.",
+      "bbc": "Erst „Lebhaftes Festival“ und „Freie Inspiration“, dann hast du bei „Stiller See“ angehalten. Diese rein grüne Palette ist hier deine einzige ruhige Antwort.",
+      "bbb": "„Lebhaftes Festival“, „Freie Inspiration“ und „Brennende Flamme“: dreimal die kräftige Seite. Unter diesen drei Antworten ist keine Pause."
+    },
+    "last": {
+      "left": "Zum Schluss hast du „Strahlende Sonne“ gewählt. Sie bleibt ganz im Gelb, der Abschluss ist also hell und einfach.",
+      "right": "Zum Schluss hast du „Tiefer Kosmos“ gewählt. Die Palette reicht von dunklem Magenta bis zu zartem Rosa, der Abschluss springt also weit von dunkel nach hell."
+    },
+    "light": {
+      "close": "Alle drei sind ähnlich hell. Nebeneinander gehen sie weich ineinander über, als Schrift und Hintergrund heben sie sich aber kaum ab.",
+      "mh": "Der Morgen ist am hellsten, die Komfortzone am dunkelsten. Du beginnst hell und ruhst bei gedimmtem Licht.",
+      "ma": "Der Morgen ist am hellsten, der Ehrgeiz am dunkelsten. Ein leichter Anfang, das Gewicht liegt auf dem, was du willst.",
+      "hm": "Die Komfortzone ist am hellsten, der Morgen am dunkelsten. Das meiste Licht bekommt der Ort, an dem du ausruhst.",
+      "ha": "Die Komfortzone ist am hellsten, der Ehrgeiz am dunkelsten. Die Helligkeit trennt Ausruhen und Wollen deutlich.",
+      "am": "Der Ehrgeiz ist am hellsten, der Morgen am dunkelsten. Die Mischung beginnt dunkel und wird heller, je näher sie deinem Wunsch kommt.",
+      "ah": "Der Ehrgeiz ist am hellsten, die Komfortzone am dunkelsten. Zum Ausruhen wird das Licht gedimmt, auf deinen Wunsch wird es gerichtet."
+    },
+    "vivid": {
+      "close": "Die beiden leuchtendsten Farben sind fast gleich stark, keine tritt allein hervor.",
+      "m": "Die Morgenfarbe leuchtet von den dreien am stärksten. Nebeneinander geht der Blick zuerst dorthin.",
+      "h": "Die Komfortfarbe leuchtet von den dreien am stärksten. Eine seltene Mischung, die den Ruheort am deutlichsten zeichnet.",
+      "a": "Die Ehrgeizfarbe leuchtet von den dreien am stärksten. Nebeneinander sieht man zuerst, was du willst."
+    },
+    "position": {
+      "m": "Deine Ehrgeizfarbe liegt näher am Morgen als an der Komfortzone. Du hast deinen Wunsch in einer Farbe gemalt, die deinem Tagesbeginn ähnelt.",
+      "h": "Deine Ehrgeizfarbe liegt näher an der Komfortzone als am Morgen. Du hast deinen Wunsch in einer Farbe gemalt, die deinem Ruheort ähnelt.",
+      "middle": "Deine Ehrgeizfarbe ist vom Morgen und von der Komfortzone etwa gleich weit entfernt. Sie ergreift keine Partei, sondern verbindet beide.",
+      "far": "Deine Ehrgeizfarbe ist weit weg vom Morgen und auch von der Komfortzone. Du hast deinen Wunsch für sich gestellt."
+    },
+    "tip": {
+      "m": "Leg etwas, das du tun willst, direkt hinter deine Morgenroutine und markiere beides im Kalender in ähnlichen Farben. Die Farben liegen nah beieinander und wirken wie ein Block.",
+      "h": "Stell einen einzigen Gegenstand in deiner Ehrgeizfarbe dorthin, wo du ausruhst. Sie liegt nah an deiner Komfortfarbe und fügt sich ruhig ein.",
+      "middle": "Schreib etwas, das du tun willst, auf einen Zettel in deiner Ehrgeizfarbe und häng ihn dorthin, wo du ihn morgens und beim Ausruhen siehst. Die Farbe verbindet beide und passt an beide Orte.",
+      "far": "Markiere nur eine Aufgabe, die du nicht vergessen willst, in deiner Ehrgeizfarbe. Sie ist weit weg von den anderen beiden und fällt sofort auf."
+    },
+    "outfit": {
+      "warm": "Deine leuchtendste Farbe ist warm. Selbst an kleinen Stellen wie Socken, Schal oder Taschenriemen sieht man sie zuerst.",
+      "cool": "Deine leuchtendste Farbe ist keine warme. Nimm sie etwas großflächiger, als Hemd oder Pullover, und halte den Rest neutral.",
+      "even": "Zwei deiner Farben sind etwa gleich stark. Zieh eine davon an und heb die andere für ein Accessoire auf."
+    },
+    "room": {
+      "light": "Deine gedämpfteste Farbe ist hell. Sie wirkt auch auf großen Flächen wie Vorhängen oder Bettwäsche nicht schwer.",
+      "clear": "Selbst deine gedämpfteste Farbe ist recht deutlich. Ein Kissen oder ein Teppich ist angenehmer als eine ganze Wand.",
+      "deep": "Deine gedämpfteste Farbe ist tief. Auf einer einzigen Fläche, etwa der Regalrückwand oder einer Wand, bringt sie Tiefe."
+    },
+    "slides": {
+      "own": "Zwei deiner Farben funktionieren so, wie sie sind: eine als Hintergrund, eine als Schrift, sogar für Fließtext.",
+      "adjusted": "Deine Farben liegen für gut lesbare Schrift zu nah beieinander. Darum bleibt eine als Hintergrund, und die Schrift behält ihre Farbfamilie, nur die Helligkeit ist geändert."
+    },
+    "companion": {
+      "dark": "Deine drei Farben sind überwiegend hell, darum ist die Partnerfarbe dunkel. Sie kommt von der Seite, die deiner Mischung am meisten fehlt.",
+      "light": "Deine drei Farben sind überwiegend tief, darum ist die Partnerfarbe hell. Sie kommt von der Seite, die deiner Mischung am meisten fehlt."
+    }
   }
 }

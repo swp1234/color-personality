@@ -16,7 +16,7 @@
     "subtitle": "Yedi renk seçimini karıştır ve sayımı gör",
     "step1": "Üç spektrum rengi seç",
     "step2": "Dört palet seç",
-    "step3": "Her puanı gör",
+    "step3": "Paletini ve yorumunu gör",
     "time_estimate": "Yaklaşık 1 dakika",
     "boundary": "Bu özgün etkinlik yalnızca buradaki seçimleri özetler. Kişilik, duygu, uyum veya sağlığı ölçmez."
   },
@@ -63,9 +63,8 @@
   "result": {
     "your_color": "En çok seçilen renk etiketi",
     "score_heading": "Yedi puanın tümü",
-    "method": "Her spektrum seçimi en yakın tona bir puan ekler; düşük doygunluk beyaz sayılır. Her palet bir puan alan rengi gösterir. En yüksek sayı gösterilir; eşitlikte liste sırası kullanılır.",
+    "method": "Her spektrum seçimi en yakın tona bir puan ekler; düşük doygunluk beyaz sayılır. Her palet bir puan alan rengi gösterir. En yüksek sayı gösterilir; eşitlik varsa eşit olan tüm renkler birlikte gösterilir.",
     "boundary": "Bu, yedi seçimin özetidir; kişilik testi veya davranış, ruh hali, uyum ya da yetenek iddiası değildir.",
-    "most_points": "En çok puanı {color} aldı",
     "moreTests": "Başka bir düşünme etkinliği"
   },
   "colors": {
@@ -92,7 +91,210 @@
   },
   "help": {
     "title": "Yedi puan nasıl okunur",
-    "p1": "Üç puan spektrumdan, dört puan paletlerden gelir. Bir renk dört ya da daha fazla puan aldıysa seçimlerinizin çoğunu o kazanmıştır. Eşit dağılım, yanıtın soruya göre değiştiğini gösterir ve bu da olağandır.",
+    "p1": "Üç puan spektrumdan, dört puan paletlerden gelir. Her şeritte farklı renkler olduğu için bir renk en fazla üç puan alabilir. Üç puan, o rengin tekrar tekrar geri geldiğini gösterir. Eşit dağılım ise yanıtın soruya göre değiştiğini gösterir. İkisi de olağandır.",
     "p2": "Renk zevki o ana bağlıdır: ışık, ekran, üzerinizdeki kıyafet. Başka bir gün tekrarlayıp karşılaştırın. Sürekli geri gelen renk; oda, sunum ya da hediye için iyi bir başlangıç olabilir."
+  },
+  "reading": {
+    "ui": {
+      "morning": "Sabah enerjisi",
+      "haven": "Konfor alanı",
+      "ambition": "Hırs",
+      "board": "Seçtiğin üç renk",
+      "hint": "Kopyalamak için renk koduna dokun",
+      "copy": "Renk kodunu kopyala",
+      "copied": "Renk kodu kopyalandı",
+      "copy_fail": "Kopyalanamadı. Kodu basılı tutup kendin kopyalayabilirsin.",
+      "save": "Paleti resim olarak kaydet",
+      "saved": "Resim kaydedildi",
+      "save_fail": "Resim kaydedilemedi",
+      "why": "Üç rengin, tek tek",
+      "relation": "Üç rengin ilişkisi",
+      "brightness": "Açıklık",
+      "vividness": "Canlılık",
+      "temperature": "Sıcaklık",
+      "warm": "Sıcak",
+      "cool": "Soğuk",
+      "between": "Arada",
+      "strip_note": "Sabah şeridinde yalnızca sıcak renkler, konfor şeridinde çoğunlukla soğuk renkler vardı. Yani bu ikisinin farkı baştan belliydi. Sıcaklıkta yalnızca hırsının rengine bak.",
+      "palettes": "Dört paletin yönü",
+      "use": "Bu karışımı kullanma yolları",
+      "outfit": "Kıyafet",
+      "room": "Oda",
+      "slides": "Sunum",
+      "background": "Arka plan",
+      "text": "Yazı",
+      "contrast": "Yazı kontrastı",
+      "sample": "Bu farkla uzun bir metin bile rahat okunur",
+      "companion": "Yanına yakışan renk",
+      "today": "Bugün dene",
+      "values": "Açıklık ve canlılık, renk kodlarından hesaplanan OKLCH değerlerinin 0 ile 100 arasına çevrilmiş hâlidir. Yazı kontrastı web erişilebilirlik formülüyle hesaplanır ve yalnızca 4,5:1 üzerindeki çiftler önerilir.",
+      "all_different": "Hepsi farklı"
+    },
+    "name": {
+      "red": {
+        "light": "Açık mercan",
+        "clear": "Parlak kırmızı",
+        "deep": "Kiremit kırmızısı"
+      },
+      "orange": {
+        "light": "Kayısı",
+        "clear": "Turuncu",
+        "deep": "Karamel"
+      },
+      "amber": {
+        "light": "Açık bal",
+        "clear": "Kehribar",
+        "deep": "Toprak sarısı"
+      },
+      "yellow": {
+        "light": "Limon kreması",
+        "clear": "Sarı",
+        "deep": "Hardal"
+      },
+      "lime": {
+        "light": "Açık fıstık yeşili",
+        "clear": "Misket limonu yeşili",
+        "deep": "Zeytin yeşili"
+      },
+      "green": {
+        "light": "Açık yeşil",
+        "clear": "Yeşil",
+        "deep": "Orman yeşili"
+      },
+      "teal": {
+        "light": "Nane yeşili",
+        "clear": "Turkuaz",
+        "deep": "Koyu turkuaz"
+      },
+      "sky": {
+        "light": "Çok açık gök mavisi",
+        "clear": "Gök mavisi",
+        "deep": "Okyanus mavisi"
+      },
+      "blue": {
+        "light": "Açık mavi",
+        "clear": "Mavi",
+        "deep": "Lacivert"
+      },
+      "purple": {
+        "light": "Lavanta",
+        "clear": "Mor",
+        "deep": "Patlıcan moru"
+      },
+      "pink": {
+        "light": "Açık pembe",
+        "clear": "Canlı pembe",
+        "deep": "Mürdüm"
+      }
+    },
+    "morning": {
+      "red": "Kırmızılarda durdun, sabah şeridinin en güçlü ucunda. Bu, yavaş yavaş ısınan bir sabahtan çok hemen başlayan bir sabaha uyuyor.",
+      "orange": "Turuncularda durdun, kırmızının gücü ile sarının ışığı arasında. Bu, biraz ısınmış bir sabaha yakın.",
+      "yellow": "Sarılarda durdun, şeridin güneş ışığına en yakın yerinde. Aklına güçten önce aydınlık gelmiş."
+    },
+    "haven": {
+      "green": "Yeşillerde durdun. Bu renk sudan ya da gece göğünden çok bitkilere ve gölgeye yakın.",
+      "blue": "Mavilerde durdun. Bu renk ormandan çok su ve gökyüzü gibi açık yerlere yakın.",
+      "purple": "Mora kadar gittin, konfor şeridinin en ucuna. Bu renk gün battıktan sonraki loş bir odaya yakın."
+    },
+    "ambition": {
+      "red": "Kırmızılardan seçtin. Uzak bir plandan çok, şimdi ilerletmek istediğin bir işe yakışıyor.",
+      "orange": "Turunculardan seçtin. Tek başına uğraşmaktan çok, başkalarıyla yürütülen bir işe yakışıyor.",
+      "yellow": "Sarılardan seçtin. Sessiz bir başarıdan çok, görülmesini istediğin bir işe yakışıyor.",
+      "green": "Yeşillerden seçtin. Bir kerede biten bir işten çok, büyümesini izlediğin bir işe yakışıyor.",
+      "blue": "Mavilerden seçtin. Kısa bir koşudan çok, uzağa bakarak kurulan bir işe yakışıyor.",
+      "purple": "Morlardan seçtin. Herkesin bildiği bir hedeften çok, başkalarına hâlâ yabancı gelen bir işe yakışıyor.",
+      "pink": "Pembelerden seçtin. Zorunlu bir işten çok, sevdiğin için başladığın bir işe yakışıyor."
+    },
+    "morning_tone": {
+      "light": "İçinde bolca beyaz var. Ses olsaydı kısık bir alarm olurdu.",
+      "clear": "İçinde beyaz da siyah da az, bu yüzden insanı hemen uyandıran bir renk.",
+      "deep": "Koyu tarafa kadar indin. Gün doğmadan önceki saate ya da sert bir kahveye yakın."
+    },
+    "haven_tone": {
+      "light": "Açık bir ton seçtin, bol ışık alan bir köşe gibi.",
+      "clear": "Net bir ton seçtin, yani dinlendiğin yerde bile rengin belli olsun istemişsin.",
+      "deep": "Koyu bir ton seçtin, ışığı kısılmış bir köşe gibi."
+    },
+    "ambition_tone": {
+      "light": "Açık bir ton seçtin. Henüz sessizce taşınan bir isteğe benziyor.",
+      "clear": "Net bir ton seçtin. Yüksek sesle söylenebilecek bir isteğe benziyor.",
+      "deep": "Koyu bir ton seçtin. Uzun zamandır taşınan bir isteğe benziyor."
+    },
+    "count": {
+      "lead3": "Yedi seçimin üçü bu renge gitti. Bir rengin alabileceği en yüksek puan bu.",
+      "lead3_2": "Bu renk üç puanla önde, başka bir renk iki puanla hemen arkasında. Bu sonucu tek renk değil, iki renk taşıyor.",
+      "lead2": "Yalnızca bu renk iki kez çıktı, diğerleri birer kez. Çok az farkla önde.",
+      "tie2": "İki renk ikişer puanla berabere. Birini seçmek yerine sonucu karışım olarak okuduk.",
+      "tie3": "Üç renk ikişer puanla berabere. Bunu üç rengin karışımı olarak okumak daha doğru.",
+      "all": "Yedi seçimin yedi farklı renge gitti. Öne çıkan bir renk yok."
+    },
+    "match": {
+      "strong_bold": "Seçtiğin üç renk canlıydı, paletlerde de daha çok güçlü tarafı aldın. İki seçim biçimi aynı yönü gösteriyor.",
+      "strong_calm": "Seçtiğin üç renk canlıydı ama paletlerde daha çok sakin tarafı aldın. Tek bir renk güçlü olabilir, renkler bir araya gelince sakinlik istemişsin.",
+      "mid_bold": "Seçtiğin üç rengin canlılığı ortadaydı ama paletlerde daha çok güçlü tarafı aldın. Hazır bir bileşim karşısında, kendi seçtiğin zamankinden daha cesurdun.",
+      "mid_calm": "Seçtiğin üç rengin canlılığı ortadaydı, paletlerde de daha çok sakin tarafı aldın. Sonuç, göze batmayan tarafta toplanıyor.",
+      "soft_bold": "Seçtiğin üç renk yumuşaktı ama paletlerde daha çok güçlü tarafı aldın. İki seçim biçimi ters yönleri gösteriyor.",
+      "soft_calm": "Seçtiğin üç renk yumuşaktı, paletlerde de daha çok sakin tarafı aldın. İki seçim biçimi de dingin tarafta."
+    },
+    "palette": {
+      "ccc": "“Sessiz Gece”, “Düzenli Netlik” ve “Durgun Göl”: üçünde de sakin taraf. Bu üç yanıtın hiçbiri göze batmıyor.",
+      "ccb": "“Sessiz Gece” ve “Düzenli Netlik” sonrasında “Yanan Alev”i seçtin. Gri bir zemine tek bir kırmızı nesne koymaya benziyor.",
+      "cbc": "“Sessiz Gece” ile “Durgun Göl” arasında “Özgür İlham” var. Sakin bir yol, ama birçok rengin karışmasına yer kalmış.",
+      "cbb": "“Sessiz Gece” ile başladın, ardından “Özgür İlham” ve “Yanan Alev” geldi. Bu, koyu bir zemine güçlü renkler koymak gibi.",
+      "bcc": "“Canlı Festival” sonrasında “Düzenli Netlik” ve “Durgun Göl”e geçtin. Bir kez coşmak yetmiş.",
+      "bcb": "“Canlı Festival” ile “Yanan Alev” arasına “Düzenli Netlik”i koydun. Güçlü renkler var, ama yanında beyaz bir boşluk da bırakılmış.",
+      "bbc": "“Canlı Festival” ve “Özgür İlham” ile gidip “Durgun Göl”de durdun. Baştan sona yeşil olan bu palet, buradaki tek sakin yanıtın.",
+      "bbb": "“Canlı Festival”, “Özgür İlham” ve “Yanan Alev”: üçünde de güçlü taraf. Bu üç yanıtın arasında bir mola yok."
+    },
+    "last": {
+      "left": "Sonda “Parlak Güneş”i seçtin. Yalnızca sarılardan oluştuğu için kapanış aydınlık ve sade.",
+      "right": "Sonda “Derin Kozmos”u seçtin. Koyu macentadan açık pembeye uzandığı için kapanışta koyudan açığa büyük bir sıçrama var."
+    },
+    "light": {
+      "close": "Üç rengin açıklığı birbirine yakın. Yan yana yumuşakça birleşirler ama yazı ve arka plan olarak zor ayrılırlar.",
+      "mh": "En açık olan sabah, en koyu olan konfor alanı. Güne aydınlık başlayıp ışığı kısarak dinleniyorsun.",
+      "ma": "En açık olan sabah, en koyu olan hırs. Başlangıç hafif, ağırlık istediğin şeyde.",
+      "hm": "En açık olan konfor alanı, en koyu olan sabah. En çok ışığı dinlendiğin yere vermişsin.",
+      "ha": "En açık olan konfor alanı, en koyu olan hırs. Dinlenmek ile istemek, açıklık farkıyla net biçimde ayrılmış.",
+      "am": "En açık olan hırs, en koyu olan sabah. Karışım karanlıkta başlıyor ve istediğin şeye doğru aydınlanıyor.",
+      "ah": "En açık olan hırs, en koyu olan konfor alanı. Dinlenirken ışık kısılıyor, istediğin şeyin üzerinde açılıyor."
+    },
+    "vivid": {
+      "close": "En canlı iki renk neredeyse eşit, bu yüzden hiçbiri tek başına öne çıkmıyor.",
+      "m": "Üçünün en canlısı sabah rengi. Yan yana koyunca göz önce ona gidiyor.",
+      "h": "Üçünün en canlısı konfor alanının rengi. Dinlenme yerini en net çizen, az rastlanan bir karışım.",
+      "a": "Üçünün en canlısı hırsının rengi. Yan yana koyunca önce istediğin şey görünüyor."
+    },
+    "position": {
+      "m": "Hırsının rengi konfor alanından çok sabaha yakın. İstediğin şeyi, günü açan renge benzer bir renkle çizmişsin.",
+      "h": "Hırsının rengi sabahtan çok konfor alanına yakın. İstediğin şeyi, dinlendiğin yere benzer bir renkle çizmişsin.",
+      "middle": "Hırsının rengi sabaha da konfor alanına da hemen hemen aynı uzaklıkta. Taraf tutmuyor, ikisini birbirine bağlıyor.",
+      "far": "Hırsının rengi sabaha da konfor alanına da uzak. İstediğin şeyi ayrı bir yere koymuşsun."
+    },
+    "tip": {
+      "m": "Yapmak istediğin bir şeyi sabah alışkanlıklarının hemen ardına koy ve ikisini takvimde benzer renklerle işaretle. Renkler yakın olduğu için tek parça gibi görünürler.",
+      "h": "Dinlendiğin yere hırsının renginde tek bir eşya koy. Konfor rengine yakın olduğu için sırıtmadan uyum sağlar.",
+      "middle": "Yapmak istediğin bir şeyi hırsının renginde bir nota yaz ve hem sabah hem dinlenirken göreceğin bir yere yapıştır. İki rengi bağladığı için iki yere de yakışır.",
+      "far": "Kaçırmak istemediğin tek bir işi hırsının rengiyle işaretle. Diğer iki renge uzak olduğu için hemen göze çarpar."
+    },
+    "outfit": {
+      "warm": "En canlı rengin sıcak bir renk. Çorap, fular ya da çanta askısı gibi küçük yerlerde bile önce o görünür.",
+      "cool": "En canlı rengin sıcak bir renk değil. Gömlek ya da kazak gibi biraz daha geniş bir yerde kullan, gerisini nötr bırak.",
+      "even": "İki rengin neredeyse aynı güçte. Birini giy, diğerini bir aksesuara bırak."
+    },
+    "room": {
+      "light": "En yumuşak rengin açık bir renk. Perde ya da nevresim gibi geniş yüzeylerde bile yormaz.",
+      "clear": "En yumuşak rengin bile oldukça belirgin. Bütün bir duvar yerine yastık ya da halı daha rahat olur.",
+      "deep": "En yumuşak rengin koyu bir renk. Kitaplığın arkası ya da tek bir duvar gibi bir yüzeyde kullanırsan derinlik katar."
+    },
+    "slides": {
+      "own": "Renklerinden ikisi olduğu gibi kullanılabilir, biri arka plan, biri yazı olarak. Uzun metin bile okunur.",
+      "adjusted": "Renklerin birbirine çok yakın, yazı net okunmuyor. Bu yüzden biri arka plan oldu, yazı ise aynı renk ailesinde kaldı ve yalnızca açıklığı değişti."
+    },
+    "companion": {
+      "dark": "Üç rengin çoğunlukla açık, bu yüzden eşini koyu seçtik. Karışımında en çok eksik olan taraftan geliyor.",
+      "light": "Üç rengin çoğunlukla koyu, bu yüzden eşini açık seçtik. Karışımında en çok eksik olan taraftan geliyor."
+    }
   }
 }

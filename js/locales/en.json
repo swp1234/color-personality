@@ -16,7 +16,7 @@
     "subtitle": "Mix seven color choices and see the count",
     "step1": "Choose three spectrum colors",
     "step2": "Choose four palettes",
-    "step3": "Review every point",
+    "step3": "See your palette and what it shows",
     "time_estimate": "About 1 minute",
     "boundary": "This author-created activity summarizes these choices only. It does not measure personality, emotion, compatibility, or health."
   },
@@ -63,9 +63,8 @@
   "result": {
     "your_color": "Most-selected color label",
     "score_heading": "All seven points",
-    "method": "Each spectrum choice adds one point to the nearest named hue; low-saturation choices count as white. Each palette displays the color that receives one point. The highest count is shown; ties use the listed color order.",
+    "method": "Each spectrum choice adds one point to the nearest named hue; low-saturation choices count as white. Each palette displays the color that receives one point. The highest count is shown; tied colors are shown together.",
     "boundary": "This is a summary of seven choices, not a personality test or a claim about behavior, mood, compatibility, or ability.",
-    "most_points": "Most points came from {color}",
     "moreTests": "Try another reflection"
   },
   "colors": {
@@ -92,7 +91,210 @@
   },
   "help": {
     "title": "How to read the seven points",
-    "p1": "Three points come from the spectrum and four from the palettes. Four or more points on one color means it won most of your choices. An even spread means your answers changed with the question, which is just as normal.",
+    "p1": "Three points come from the spectrum and four from the palettes. Each strip covers different colors, so one color can reach three points at most. Three means that color kept coming back. An even spread means your answers changed with the question, which is just as normal.",
     "p2": "Color taste depends on the moment: the light, your screen, what you are wearing. Repeat it on another day and compare. A color that keeps coming back is a handy starting point for a room, a presentation or a gift."
+  },
+  "reading": {
+    "ui": {
+      "morning": "Morning energy",
+      "haven": "Comfort zone",
+      "ambition": "Ambition",
+      "board": "The three colors you picked",
+      "hint": "Tap a color code to copy it",
+      "copy": "Copy color code",
+      "copied": "Color code copied",
+      "copy_fail": "Could not copy. Press and hold the code to copy it yourself.",
+      "save": "Save the palette image",
+      "saved": "Image saved",
+      "save_fail": "The image could not be saved",
+      "why": "Your three colors, one at a time",
+      "relation": "How the three relate",
+      "brightness": "Brightness",
+      "vividness": "Vividness",
+      "temperature": "Temperature",
+      "warm": "Warm",
+      "cool": "Cool",
+      "between": "In between",
+      "strip_note": "The morning strip only had warm colors and the comfort strip was mostly cool, so the gap between those two was built in. Temperature only tells you something about the ambition color.",
+      "palettes": "Where your four palettes point",
+      "use": "Ways to use this mix",
+      "outfit": "Clothes",
+      "room": "Room",
+      "slides": "Slides",
+      "background": "Background",
+      "text": "Text",
+      "contrast": "Text contrast",
+      "sample": "Body text reads comfortably here",
+      "companion": "A color to go with them",
+      "today": "One thing to try today",
+      "values": "Brightness and vividness are OKLCH values worked out from your color codes and scaled to 0–100. Text contrast uses the web accessibility formula, and only pairs above 4.5:1 are suggested.",
+      "all_different": "All different"
+    },
+    "name": {
+      "red": {
+        "light": "Pale coral",
+        "clear": "Bright red",
+        "deep": "Brick red"
+      },
+      "orange": {
+        "light": "Apricot",
+        "clear": "Orange",
+        "deep": "Caramel"
+      },
+      "amber": {
+        "light": "Pale honey",
+        "clear": "Amber",
+        "deep": "Ochre"
+      },
+      "yellow": {
+        "light": "Lemon cream",
+        "clear": "Yellow",
+        "deep": "Mustard"
+      },
+      "lime": {
+        "light": "Pale lime",
+        "clear": "Lime green",
+        "deep": "Olive"
+      },
+      "green": {
+        "light": "Soft green",
+        "clear": "Green",
+        "deep": "Forest green"
+      },
+      "teal": {
+        "light": "Mint",
+        "clear": "Teal",
+        "deep": "Deep teal"
+      },
+      "sky": {
+        "light": "Pale sky blue",
+        "clear": "Sky blue",
+        "deep": "Ocean blue"
+      },
+      "blue": {
+        "light": "Soft blue",
+        "clear": "Blue",
+        "deep": "Navy"
+      },
+      "purple": {
+        "light": "Lavender",
+        "clear": "Purple",
+        "deep": "Aubergine"
+      },
+      "pink": {
+        "light": "Blush pink",
+        "clear": "Hot pink",
+        "deep": "Plum"
+      }
+    },
+    "morning": {
+      "red": "You stopped in the reds, the strongest end of the morning strip. That suits a morning that starts at once better than one that warms up slowly.",
+      "orange": "You stopped in the oranges, between the push of red and the light of yellow. It is closer to a morning that has already warmed up a little.",
+      "yellow": "You stopped in the yellows, the part of the strip nearest to sunlight. Brightness came to mind before force."
+    },
+    "haven": {
+      "green": "You stopped in the greens. That is closer to plants and shade than to water or a night sky.",
+      "blue": "You stopped in the blues. That is closer to open places like water or sky than to a forest.",
+      "purple": "You went all the way to purple, the far end of the comfort strip. It is closer to a dim room after sunset."
+    },
+    "ambition": {
+      "red": "You chose from the reds. It fits something you want to push right now more than a distant plan.",
+      "orange": "You chose from the oranges. It fits something you move forward with other people more than a solo effort.",
+      "yellow": "You chose from the yellows. It fits something you want people to notice more than a quiet win.",
+      "green": "You chose from the greens. It fits something you keep going and watch grow more than a one-off finish.",
+      "blue": "You chose from the blues. It fits something you build with a long view more than a quick dash.",
+      "purple": "You chose from the purples. It fits something other people still find unfamiliar more than a goal everyone knows.",
+      "pink": "You chose from the pinks. It fits something you started because you love it more than something you have to do."
+    },
+    "morning_tone": {
+      "light": "There is a lot of white in it. As a sound, it would be a quiet alarm.",
+      "clear": "It has little white or black in it, so it is a wide-awake kind of color.",
+      "deep": "You went down into the dark part, closer to the hour before sunrise or a strong coffee."
+    },
+    "haven_tone": {
+      "light": "You kept it pale, like a spot that gets plenty of daylight.",
+      "clear": "You kept it clear, so even your resting place has a definite color.",
+      "deep": "You kept it deep, like a spot with the lights turned down."
+    },
+    "ambition_tone": {
+      "light": "You kept it pale, so it looks like a wish you are still holding quietly.",
+      "clear": "You kept it clear, so it looks like a wish you would not mind saying out loud.",
+      "deep": "You kept it deep, so it looks like a wish you have carried for a while."
+    },
+    "count": {
+      "lead3": "Three of your seven choices landed on this color. That is the highest score one color can reach.",
+      "lead3_2": "This color leads with three, and another sits right behind with two. Two colors carried this result, not one.",
+      "lead2": "This was the only color to come up twice, and the rest appeared once each. It leads by a very small step.",
+      "tie2": "Two colors tied with two points each. We kept both and read it as a mix.",
+      "tie3": "Three colors tied with two points each. This is a three-way mix, not one color.",
+      "all": "Your seven choices went to seven different colors. Nothing came out ahead."
+    },
+    "match": {
+      "strong_bold": "The three colors you picked were vivid, and you mostly took the bolder palettes too. Both kinds of choice point the same way.",
+      "strong_calm": "The three colors you picked were vivid, but you mostly took the quieter palettes. One color can be loud, it seems, as long as the group stays calm.",
+      "mid_bold": "The three colors you picked were middling in vividness, but you mostly took the bolder palettes. You were more daring with a finished set than on your own.",
+      "mid_calm": "The three colors you picked were middling in vividness, and you mostly took the quieter palettes. The result gathers on the side that does not shout.",
+      "soft_bold": "The three colors you picked were muted, but you mostly took the bolder palettes. The two kinds of choice point in opposite directions.",
+      "soft_calm": "The three colors you picked were muted, and you mostly took the quieter palettes. Both kinds of choice land on the calm side."
+    },
+    "palette": {
+      "ccc": "Quiet Night, Ordered Clarity and Still Lake were all on the quiet side. None of these three answers stands out.",
+      "ccb": "You went through Quiet Night and Ordered Clarity, then took Burning Flame. It is like placing a single red object on a gray background.",
+      "cbc": "Free Inspiration sits between Quiet Night and Still Lake. A quiet run, with room left for several colors to mix.",
+      "cbb": "You began with Quiet Night, then took Free Inspiration and Burning Flame. That is strong color laid over a dark base.",
+      "bcc": "After Vibrant Festival you moved to Ordered Clarity and Still Lake. One burst of color was enough.",
+      "bcb": "You put Ordered Clarity between Vibrant Festival and Burning Flame. Strong color, with some white space kept beside it.",
+      "bbc": "You ran through Vibrant Festival and Free Inspiration, then stopped at Still Lake. That all-green palette is your only quiet answer here.",
+      "bbb": "Vibrant Festival, Free Inspiration and Burning Flame were all on the bold side. None of these three answers takes a rest."
+    },
+    "last": {
+      "left": "You finished with Radiant Sun. It stays within yellow, so the ending is bright and simple.",
+      "right": "You finished with Deep Cosmos. It runs from dark magenta to pale pink, so the ending has a wide jump from dark to light."
+    },
+    "light": {
+      "close": "The three are about equally bright. They blend softly side by side, but they are weak as text and background.",
+      "mh": "Morning is the brightest and the comfort zone is the darkest. You open bright and rest with the lights low.",
+      "ma": "Morning is the brightest and ambition is the darkest. A light start, with the weight placed on what you want.",
+      "hm": "The comfort zone is the brightest and morning is the darkest. You gave the most light to the place where you rest.",
+      "ha": "The comfort zone is the brightest and ambition is the darkest. Brightness draws a clear line between resting and wanting.",
+      "am": "Ambition is the brightest and morning is the darkest. The mix starts dark and gets lighter toward what you want.",
+      "ah": "Ambition is the brightest and the comfort zone is the darkest. The lights go down for rest and come up on what you want."
+    },
+    "vivid": {
+      "close": "The two most vivid colors are almost level, so no single one steps forward.",
+      "m": "Morning is the most vivid of the three. Put side by side, it is where the eye goes first.",
+      "h": "The comfort zone is the most vivid of the three. It is an unusual mix that draws the resting place most sharply.",
+      "a": "Ambition is the most vivid of the three. Put side by side, what you want shows up first."
+    },
+    "position": {
+      "m": "Your ambition color is nearer to morning than to the comfort zone. You drew what you want in a color close to the one that starts your day.",
+      "h": "Your ambition color is nearer to the comfort zone than to morning. You drew what you want in a color close to the one where you rest.",
+      "middle": "Your ambition color is about as far from morning as from the comfort zone. It takes no side and links the two.",
+      "far": "Your ambition color is far from both morning and the comfort zone. You set what you want apart from the rest."
+    },
+    "tip": {
+      "m": "Put one thing you want to do right after your morning routine, and mark both in similar colors on your calendar. The two colors are close, so they read as one block.",
+      "h": "Place a single object in your ambition color where you rest. It is close to your comfort color, so it will fit in without shouting.",
+      "middle": "Write one thing you want to do on a note in your ambition color, and stick it where you see it both in the morning and when you rest. It links the two colors, so it fits either place.",
+      "far": "Mark just one task you do not want to miss in your ambition color. It is far from the other two, so that one task will catch your eye."
+    },
+    "outfit": {
+      "warm": "Your most vivid color is a warm one. Even in small places like socks, a scarf or a bag strap, it shows first.",
+      "cool": "Your most vivid color is not a warm one. Use it a little wider, as a shirt or a knit, and keep the rest neutral.",
+      "even": "Two of your colors are about equally strong. Wear one of them and leave the other for an accessory."
+    },
+    "room": {
+      "light": "Your most muted color is a pale one. It is easy to live with on large areas like curtains or bedding.",
+      "clear": "Even your most muted color is fairly strong. A cushion or a rug will be easier to live with than a whole wall.",
+      "deep": "Your most muted color is a deep one. Use it on one surface, such as the back of a shelf or a single wall, to add depth."
+    },
+    "slides": {
+      "own": "Two of your own colors work as they are, one as the background and one as the text, even for body copy.",
+      "adjusted": "Your colors are too close to each other for clear text. So one stays as the background, and the text keeps the same hue family with only its brightness changed."
+    },
+    "companion": {
+      "dark": "Your three colors are mostly light, so the partner is dark. It comes from the side your mix lacks most.",
+      "light": "Your three colors are mostly deep, so the partner is light. It comes from the side your mix lacks most."
+    }
   }
 }

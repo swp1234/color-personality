@@ -16,7 +16,7 @@
     "subtitle": "Campur tujuh pilihan dan lihat hitungannya",
     "step1": "Pilih tiga warna spektrum",
     "step2": "Pilih empat palet",
-    "step3": "Lihat setiap poin",
+    "step3": "Lihat palet dan penjelasannya",
     "time_estimate": "Sekitar 1 menit",
     "boundary": "Aktivitas buatan penulis ini hanya merangkum pilihan di sini. Ini tidak mengukur kepribadian, emosi, kecocokan, atau kesehatan."
   },
@@ -63,9 +63,8 @@
   "result": {
     "your_color": "Label warna yang paling sering dipilih",
     "score_heading": "Semua tujuh poin",
-    "method": "Setiap pilihan spektrum memberi satu poin pada rona terdekat; saturasi rendah dihitung putih. Setiap palet menampilkan warna penerima satu poin. Nilai tertinggi ditampilkan; seri mengikuti urutan daftar.",
+    "method": "Setiap pilihan spektrum memberi satu poin pada rona terdekat; saturasi rendah dihitung putih. Setiap palet menampilkan warna penerima satu poin. Nilai tertinggi ditampilkan; jika seri, semua warna yang seri ditampilkan bersama.",
     "boundary": "Ini ringkasan tujuh pilihan, bukan tes kepribadian atau klaim tentang perilaku, suasana hati, kecocokan, atau kemampuan.",
-    "most_points": "{color} mendapat poin terbanyak",
     "moreTests": "Refleksi lain"
   },
   "colors": {
@@ -92,7 +91,210 @@
   },
   "help": {
     "title": "Cara membaca tujuh poin",
-    "p1": "Tiga poin berasal dari spektrum dan empat dari palet. Jika satu warna mendapat empat poin atau lebih, warna itu menang di sebagian besar pilihan. Jika merata, jawaban Anda berubah sesuai pertanyaan, dan itu sama wajarnya.",
+    "p1": "Tiga poin berasal dari spektrum dan empat dari palet. Setiap pita berisi warna berbeda, jadi satu warna paling banyak mendapat tiga poin. Tiga poin berarti warna itu terus kembali. Jika merata, jawaban Anda berubah sesuai pertanyaan. Keduanya sama wajarnya.",
     "p2": "Selera warna bergantung pada suasana: cahaya, layar, pakaian yang dikenakan. Ulangi di hari lain dan bandingkan. Warna yang terus muncul bisa jadi titik awal untuk kamar, presentasi, atau hadiah."
+  },
+  "reading": {
+    "ui": {
+      "morning": "Energi pagi",
+      "haven": "Zona nyaman",
+      "ambition": "Ambisi",
+      "board": "Tiga warna pilihanmu",
+      "hint": "Ketuk kode warna untuk menyalinnya",
+      "copy": "Salin kode warna",
+      "copied": "Kode warna disalin",
+      "copy_fail": "Gagal menyalin. Tekan lama kodenya untuk menyalin sendiri.",
+      "save": "Simpan palet sebagai gambar",
+      "saved": "Gambar tersimpan",
+      "save_fail": "Gambar gagal disimpan",
+      "why": "Tiga warnamu, satu per satu",
+      "relation": "Hubungan ketiga warna",
+      "brightness": "Kecerahan",
+      "vividness": "Kepekatan",
+      "temperature": "Suhu",
+      "warm": "Hangat",
+      "cool": "Dingin",
+      "between": "Di tengah",
+      "strip_note": "Pita pagi hanya berisi warna hangat dan pita zona nyaman hampir semuanya dingin, jadi beda suhu keduanya memang sudah dari sana. Untuk suhu, perhatikan warna ambisi saja.",
+      "palettes": "Arah empat paletmu",
+      "use": "Cara memakai perpaduan ini",
+      "outfit": "Pakaian",
+      "room": "Kamar",
+      "slides": "Slide presentasi",
+      "background": "Latar",
+      "text": "Teks",
+      "contrast": "Kontras teks",
+      "sample": "Dengan kontras ini, teks panjang pun nyaman dibaca",
+      "companion": "Warna pendamping",
+      "today": "Coba hari ini",
+      "values": "Kecerahan dan kepekatan adalah nilai OKLCH yang dihitung dari kode warnamu lalu diubah ke skala 0 sampai 100. Kontras teks memakai rumus aksesibilitas web, dan hanya pasangan di atas 4,5:1 yang disarankan.",
+      "all_different": "Semuanya berbeda"
+    },
+    "name": {
+      "red": {
+        "light": "Koral muda",
+        "clear": "Merah terang",
+        "deep": "Merah bata"
+      },
+      "orange": {
+        "light": "Aprikot",
+        "clear": "Oranye",
+        "deep": "Karamel"
+      },
+      "amber": {
+        "light": "Madu muda",
+        "clear": "Kuning ambar",
+        "deep": "Kuning oker"
+      },
+      "yellow": {
+        "light": "Krem lemon",
+        "clear": "Kuning",
+        "deep": "Kuning mustar"
+      },
+      "lime": {
+        "light": "Hijau limau muda",
+        "clear": "Hijau limau",
+        "deep": "Hijau zaitun"
+      },
+      "green": {
+        "light": "Hijau muda",
+        "clear": "Hijau",
+        "deep": "Hijau hutan"
+      },
+      "teal": {
+        "light": "Hijau mint",
+        "clear": "Hijau toska",
+        "deep": "Toska tua"
+      },
+      "sky": {
+        "light": "Biru langit pucat",
+        "clear": "Biru langit",
+        "deep": "Biru laut dalam"
+      },
+      "blue": {
+        "light": "Biru muda",
+        "clear": "Biru",
+        "deep": "Biru dongker"
+      },
+      "purple": {
+        "light": "Lavender",
+        "clear": "Ungu",
+        "deep": "Ungu terung"
+      },
+      "pink": {
+        "light": "Merah muda pucat",
+        "clear": "Merah muda menyala",
+        "deep": "Ungu plum"
+      }
+    },
+    "morning": {
+      "red": "Kamu berhenti di kelompok merah, ujung terkuat pita pagi. Ini lebih cocok dengan pagi yang langsung jalan daripada pagi yang pelan-pelan hangat.",
+      "orange": "Kamu berhenti di kelompok oranye, di antara dorongan merah dan terang kuning. Ini mirip pagi yang sudah mulai hangat.",
+      "yellow": "Kamu berhenti di kelompok kuning, bagian pita yang paling dekat dengan sinar matahari. Yang terpikir lebih dulu adalah terang, bukan tenaga."
+    },
+    "haven": {
+      "green": "Kamu berhenti di kelompok hijau. Ini lebih dekat dengan tanaman dan tempat teduh daripada air atau langit malam.",
+      "blue": "Kamu berhenti di kelompok biru. Ini lebih dekat dengan tempat lapang seperti air dan langit daripada hutan.",
+      "purple": "Kamu sampai ke ungu, ujung pita zona nyaman. Ini lebih dekat dengan kamar temaram setelah matahari terbenam."
+    },
+    "ambition": {
+      "red": "Kamu memilih dari kelompok merah. Warna ini lebih cocok untuk hal yang ingin didorong sekarang daripada rencana yang masih jauh.",
+      "orange": "Kamu memilih dari kelompok oranye. Warna ini lebih cocok untuk hal yang dikerjakan bersama orang lain daripada perjuangan sendirian.",
+      "yellow": "Kamu memilih dari kelompok kuning. Warna ini lebih cocok untuk hal yang ingin dilihat orang daripada keberhasilan diam-diam.",
+      "green": "Kamu memilih dari kelompok hijau. Warna ini lebih cocok untuk hal yang tumbuh perlahan daripada yang selesai sekali jalan.",
+      "blue": "Kamu memilih dari kelompok biru. Warna ini lebih cocok untuk hal yang dibangun dengan pandangan jauh daripada lari cepat.",
+      "purple": "Kamu memilih dari kelompok ungu. Warna ini lebih cocok untuk hal yang masih asing bagi orang lain daripada tujuan yang sudah dikenal semua orang.",
+      "pink": "Kamu memilih dari kelompok merah muda. Warna ini lebih cocok untuk hal yang dimulai karena suka daripada karena kewajiban."
+    },
+    "morning_tone": {
+      "light": "Campuran putihnya banyak. Kalau berupa suara, ini alarm yang pelan.",
+      "clear": "Putih dan hitamnya sedikit, jadi warna ini langsung membuat mata terbuka.",
+      "deep": "Kamu turun sampai bagian gelap, lebih dekat ke saat sebelum matahari terbit atau kopi yang kental."
+    },
+    "haven_tone": {
+      "light": "Kamu memilihnya pucat, seperti sudut yang banyak kena cahaya.",
+      "clear": "Kamu memilihnya jelas, jadi tempat istirahat pun punya warna yang tegas.",
+      "deep": "Kamu memilihnya gelap, seperti sudut dengan lampu yang diredupkan."
+    },
+    "ambition_tone": {
+      "light": "Kamu memilihnya pucat, jadi tampak seperti keinginan yang masih disimpan diam-diam.",
+      "clear": "Kamu memilihnya jelas, jadi tampak seperti keinginan yang tidak masalah diceritakan.",
+      "deep": "Kamu memilihnya gelap, jadi tampak seperti keinginan yang sudah lama dibawa."
+    },
+    "count": {
+      "lead3": "Tiga dari tujuh pilihanmu jatuh ke warna ini. Itu nilai tertinggi yang bisa dicapai satu warna.",
+      "lead3_2": "Warna ini memimpin dengan tiga, dan satu warna lain tepat di belakangnya dengan dua. Hasil ini dibawa dua warna, bukan satu.",
+      "lead2": "Hanya warna ini yang muncul dua kali, sisanya masing-masing sekali. Ia unggul sangat tipis.",
+      "tie2": "Dua warna seri dengan dua poin. Kami tidak memaksa memilih satu dan membacanya sebagai campuran.",
+      "tie3": "Tiga warna seri dengan dua poin. Lebih tepat dibaca sebagai campuran tiga warna.",
+      "all": "Tujuh pilihanmu jatuh ke tujuh warna berbeda. Tidak ada yang unggul."
+    },
+    "match": {
+      "strong_bold": "Tiga warna pilihanmu pekat, dan paletnya pun lebih sering dari sisi yang berani. Dua cara memilih ini menunjuk arah yang sama.",
+      "strong_calm": "Tiga warna pilihanmu pekat, tetapi paletnya lebih sering dari sisi yang tenang. Satu warna boleh kuat, asal saat berkumpul suasananya tetap kalem.",
+      "mid_bold": "Tiga warna pilihanmu sedang kepekatannya, tetapi paletnya lebih sering dari sisi yang berani. Kamu lebih nekat di depan paduan yang sudah jadi daripada saat memilih sendiri.",
+      "mid_calm": "Tiga warna pilihanmu sedang kepekatannya, dan paletnya lebih sering dari sisi yang tenang. Hasilnya berkumpul di sisi yang tidak mencolok.",
+      "soft_bold": "Tiga warna pilihanmu lembut, tetapi paletnya lebih sering dari sisi yang berani. Dua cara memilih ini menunjuk arah yang berlawanan.",
+      "soft_calm": "Tiga warna pilihanmu lembut, dan paletnya pun lebih sering dari sisi yang tenang. Dua cara memilih ini sama-sama jatuh di sisi kalem."
+    },
+    "palette": {
+      "ccc": "“Malam Tenang”, “Kejelasan Teratur”, dan “Danau Tenang”: tiga kali di sisi yang tenang. Di antara ketiganya tidak ada jawaban yang menonjol.",
+      "ccb": "Setelah “Malam Tenang” dan “Kejelasan Teratur”, kamu memilih “Api Menyala”. Mirip menaruh satu benda merah di latar abu-abu.",
+      "cbc": "“Inspirasi Bebas” berada di antara “Malam Tenang” dan “Danau Tenang”. Jalurnya tenang, tetapi masih ada tempat untuk banyak warna bercampur.",
+      "cbb": "Kamu mulai dari “Malam Tenang”, lalu “Inspirasi Bebas” dan “Api Menyala”. Ini warna kuat di atas dasar gelap.",
+      "bcc": "Setelah “Festival Meriah”, kamu pindah ke “Kejelasan Teratur” dan “Danau Tenang”. Sekali meriah sudah cukup.",
+      "bcb": "Kamu menaruh “Kejelasan Teratur” di antara “Festival Meriah” dan “Api Menyala”. Suka warna kuat, tetapi tetap menyisakan ruang putih.",
+      "bbc": "Kamu melewati “Festival Meriah” dan “Inspirasi Bebas”, lalu berhenti di “Danau Tenang”. Palet serba hijau itu satu-satunya jawaban tenang di sini.",
+      "bbb": "“Festival Meriah”, “Inspirasi Bebas”, dan “Api Menyala”: tiga kali di sisi yang berani. Di antara ketiganya tidak ada jawaban untuk beristirahat."
+    },
+    "last": {
+      "left": "Terakhir kamu memilih “Matahari Bersinar”. Isinya hanya kuning, jadi penutupnya terang dan sederhana.",
+      "right": "Terakhir kamu memilih “Kosmos Dalam”. Warnanya dari magenta tua sampai merah muda pucat, jadi penutupnya melompat jauh dari gelap ke terang."
+    },
+    "light": {
+      "close": "Ketiganya hampir sama cerah. Berdampingan mereka menyatu dengan lembut, tetapi bedanya kurang untuk teks dan latar.",
+      "mh": "Pagi paling terang dan zona nyaman paling gelap. Hari dibuka dengan terang, lalu istirahat dengan lampu redup.",
+      "ma": "Pagi paling terang dan ambisi paling gelap. Awalnya ringan, bobotnya ada pada hal yang kamu inginkan.",
+      "hm": "Zona nyaman paling terang dan pagi paling gelap. Cahaya terbanyak kamu berikan ke tempat istirahat.",
+      "ha": "Zona nyaman paling terang dan ambisi paling gelap. Terang dan gelap memisahkan istirahat dan keinginan dengan jelas.",
+      "am": "Ambisi paling terang dan pagi paling gelap. Paduan ini mulai dari gelap lalu makin terang ke arah keinginanmu.",
+      "ah": "Ambisi paling terang dan zona nyaman paling gelap. Lampu diredupkan untuk istirahat dan diarahkan ke hal yang kamu inginkan."
+    },
+    "vivid": {
+      "close": "Dua warna terpekat hampir setara, jadi tidak ada satu warna yang maju sendiri.",
+      "m": "Warna pagi paling pekat di antara ketiganya. Saat dijajarkan, mata pergi ke sana lebih dulu.",
+      "h": "Warna zona nyaman paling pekat di antara ketiganya. Jarang ada paduan yang menggambar tempat istirahat setegas ini.",
+      "a": "Warna ambisi paling pekat di antara ketiganya. Saat dijajarkan, hal yang kamu inginkan terlihat lebih dulu."
+    },
+    "position": {
+      "m": "Warna ambisimu lebih dekat ke pagi daripada ke zona nyaman. Kamu menggambar keinginanmu dengan warna yang mirip pembuka hari.",
+      "h": "Warna ambisimu lebih dekat ke zona nyaman daripada ke pagi. Kamu menggambar keinginanmu dengan warna yang mirip tempat istirahat.",
+      "middle": "Jarak warna ambisimu ke pagi dan ke zona nyaman hampir sama. Ia tidak memihak, tetapi menghubungkan keduanya.",
+      "far": "Warna ambisimu jauh dari pagi maupun dari zona nyaman. Kamu menaruh keinginanmu di tempat tersendiri."
+    },
+    "tip": {
+      "m": "Taruh satu hal yang ingin kamu lakukan tepat setelah rutinitas pagi, lalu tandai keduanya dengan warna yang mirip di kalender. Warnanya berdekatan, jadi terlihat sebagai satu bagian.",
+      "h": "Taruh satu benda saja berwarna ambisimu di tempat kamu beristirahat. Warnanya dekat dengan warna zona nyamanmu, jadi tidak akan terasa asing.",
+      "middle": "Tulis satu hal yang ingin kamu lakukan di kertas berwarna ambisimu, lalu tempel di tempat yang terlihat saat pagi dan saat istirahat. Warna ini menghubungkan keduanya, jadi cocok di mana pun.",
+      "far": "Tandai satu tugas saja yang tidak boleh terlewat dengan warna ambisimu. Warnanya jauh dari dua lainnya, jadi langsung terlihat."
+    },
+    "outfit": {
+      "warm": "Warnamu yang paling pekat itu hangat. Di bagian kecil seperti kaus kaki, syal, atau tali tas pun ia terlihat lebih dulu.",
+      "cool": "Warnamu yang paling pekat bukan warna hangat. Pakai agak luas, misalnya di kemeja atau baju rajut, dan biarkan sisanya netral.",
+      "even": "Dua warnamu hampir sama kuat. Kenakan salah satunya dan sisakan yang lain untuk aksesori."
+    },
+    "room": {
+      "light": "Warnamu yang paling lembut itu pucat. Di bidang besar seperti tirai atau seprai pun tidak terasa berat.",
+      "clear": "Warnamu yang paling lembut pun masih cukup tegas. Bantal atau karpet akan lebih nyaman daripada satu dinding penuh.",
+      "deep": "Warnamu yang paling lembut itu gelap. Pakai di satu bidang saja, seperti bagian belakang rak atau satu dinding, supaya terasa berdimensi."
+    },
+    "slides": {
+      "own": "Dua warnamu bisa langsung dipakai, satu untuk latar dan satu untuk teks, bahkan untuk paragraf.",
+      "adjusted": "Warna-warnamu terlalu dekat untuk teks yang jelas. Jadi satu dipakai sebagai latar, dan teksnya tetap sekeluarga warna, hanya kecerahannya yang diubah."
+    },
+    "companion": {
+      "dark": "Tiga warnamu cenderung terang, jadi pasangannya gelap. Warna ini diambil dari sisi yang paling kurang di paduanmu.",
+      "light": "Tiga warnamu cenderung tua, jadi pasangannya terang. Warna ini diambil dari sisi yang paling kurang di paduanmu."
+    }
   }
 }
