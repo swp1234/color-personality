@@ -9,7 +9,7 @@
   },
   "app": {
     "skipLink": "Ana icerege git",
-    "loading": "Yukleniyor..."
+    "loading": "Yükleniyor..."
   },
   "intro": {
     "title": "Renk seçimi karıştırıcı",
@@ -31,28 +31,28 @@
   "phase1": {
     "badge": "Ana Palet",
     "prompt1": "Sabah enerjinin rengi ne?",
-    "prompt2": "Konfor alaninin rengi ne?",
+    "prompt2": "Konfor alanının rengi ne?",
     "prompt3": "Hirsinin rengi ne?"
   },
   "phase2": {
     "badge": "Renk Tepkileri",
-    "prompt": "Hangi palet seni daha cok cekiyor?",
+    "prompt": "Hangi palet seni daha çok çekiyor?",
     "vs": "VS",
     "counts_toward": "{color} için sayılır",
     "pair1": {
       "left": "Sessiz Gece",
-      "right": "Canli Festival"
+      "right": "Canlı Festival"
     },
     "pair2": {
-      "left": "Ozgur Ilham",
-      "right": "Duzenli Netlik"
+      "left": "Özgür İlham",
+      "right": "Düzenli Netlik"
     },
     "pair3": {
       "left": "Yanan Alev",
       "right": "Durgun Gol"
     },
     "pair4": {
-      "left": "Parlak Gunes",
+      "left": "Parlak Güneş",
       "right": "Derin Kozmos"
     }
   },

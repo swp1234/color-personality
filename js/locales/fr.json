@@ -30,12 +30,12 @@
   },
   "phase1": {
     "badge": "Palette Primaire",
-    "prompt1": "Quelle couleur a votre energie matinale?",
+    "prompt1": "Quelle couleur a votre énergie matinale?",
     "prompt2": "Quelle couleur a votre zone de confort?",
     "prompt3": "Quelle couleur a votre ambition?"
   },
   "phase2": {
-    "badge": "Reactions de Couleur",
+    "badge": "Réactions de Couleur",
     "prompt": "Quelle palette vous attire le plus?",
     "vs": "VS",
     "counts_toward": "Compte pour {color}",
@@ -45,7 +45,7 @@
     },
     "pair2": {
       "left": "Inspiration Libre",
-      "right": "Clarte Ordonnee"
+      "right": "Clarté Ordonnée"
     },
     "pair3": {
       "left": "Flamme Ardente",

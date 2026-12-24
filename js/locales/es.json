@@ -30,13 +30,13 @@
   },
   "phase1": {
     "badge": "Paleta Primaria",
-    "prompt1": "Que color tiene tu energia matutina?",
-    "prompt2": "Que color tiene tu zona de confort?",
-    "prompt3": "Que color tiene tu ambicion?"
+    "prompt1": "¿Qué color tiene tu energía matutina?",
+    "prompt2": "¿Qué color tiene tu zona de confort?",
+    "prompt3": "¿Qué color tiene tu ambición?"
   },
   "phase2": {
     "badge": "Reacciones de Color",
-    "prompt": "Cual paleta te atrae mas?",
+    "prompt": "¿Qué paleta te atrae más?",
     "vs": "VS",
     "counts_toward": "Suma para {color}",
     "pair1": {
@@ -44,7 +44,7 @@
       "right": "Festival Vibrante"
     },
     "pair2": {
-      "left": "Inspiracion Libre",
+      "left": "Inspiración Libre",
       "right": "Claridad Ordenada"
     },
     "pair3": {
