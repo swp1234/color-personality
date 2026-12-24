@@ -132,7 +132,7 @@ class ColorChoiceMixer {
   async saveImage(){
     if(!this.reading)return;
     try{
-      if(document.fonts?.ready)await document.fonts.ready;
+      if(document.fonts?.ready)await Promise.race([document.fonts.ready,new Promise(done=>setTimeout(done,1500))]); // a font server that never answers must not block saving
       const blob=await new Promise(done=>this.drawCard().toBlob(done,'image/png'));if(!blob)throw new Error('no image');
       const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download='color-palette.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
       this.status('save-status','reading.ui.saved');this.track('color_personality_image_save');
