@@ -32,7 +32,7 @@
     "badge": "Ana Palet",
     "prompt1": "Sabah enerjinin rengi ne?",
     "prompt2": "Konfor alanının rengi ne?",
-    "prompt3": "Hirsinin rengi ne?"
+    "prompt3": "Hırsının rengi ne?"
   },
   "phase2": {
     "badge": "Renk Tepkileri",
@@ -49,7 +49,7 @@
     },
     "pair3": {
       "left": "Yanan Alev",
-      "right": "Durgun Gol"
+      "right": "Durgun Göl"
     },
     "pair4": {
       "left": "Parlak Güneş",
