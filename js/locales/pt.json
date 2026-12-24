@@ -8,7 +8,7 @@
     "twitter_description": "Escolha três cores e quatro paletas e veja uma contagem transparente de sete pontos. Entretenimento, não avaliação de personalidade."
   },
   "app": {
-    "skipLink": "Ir para o conteudo principal",
+    "skipLink": "Ir para o conteúdo principal",
     "loading": "Carregando..."
   },
   "intro": {
@@ -30,12 +30,12 @@
   },
   "phase1": {
     "badge": "Paleta Primaria",
-    "prompt1": "Qual e a cor da sua energia matinal?",
-    "prompt2": "Qual e a cor da sua zona de conforto?",
-    "prompt3": "Qual e a cor da sua ambicao?"
+    "prompt1": "Qual é a cor da sua energia matinal?",
+    "prompt2": "Qual é a cor da sua zona de conforto?",
+    "prompt3": "Qual é a cor da sua ambição?"
   },
   "phase2": {
-    "badge": "Reacoes de Cor",
+    "badge": "Reações de Cor",
     "prompt": "Qual paleta te atrai mais?",
     "vs": "VS",
     "counts_toward": "Conta para {color}",
@@ -44,7 +44,7 @@
       "right": "Festival Vibrante"
     },
     "pair2": {
-      "left": "Inspiracao Livre",
+      "left": "Inspiração Livre",
       "right": "Clareza Ordenada"
     },
     "pair3": {
@@ -88,7 +88,7 @@
     "brain": "Quiz de estilo de decisão"
   },
   "game": {
-    "back": "Pagina Inicial DopaBrain"
+    "back": "Página Inicial DopaBrain"
   },
   "help": {
     "title": "Como ler os sete pontos",
