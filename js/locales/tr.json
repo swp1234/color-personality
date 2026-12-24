@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Renk seçimi karıştırıcı | DopaBrain",
+    "page_title": "Renk Testi - 7 seçim yap, paletini gör | DopaBrain",
     "description": "Üç renk ve dört palet seçin, şeffaf yedi puanlık sayımı görün. Eğlence amaçlıdır, kişilik değerlendirmesi değildir.",
-    "og_title": "Renk seçimi karıştırıcı",
+    "og_title": "Renk Testi - 7 seçim yap, paletini gör",
     "og_description": "Üç renk ve dört palet seçin, şeffaf yedi puanlık sayımı görün. Eğlence amaçlıdır, kişilik değerlendirmesi değildir.",
-    "twitter_title": "Renk seçimi karıştırıcı",
+    "twitter_title": "Renk Testi - 7 seçim yap, paletini gör",
     "twitter_description": "Üç renk ve dört palet seçin, şeffaf yedi puanlık sayımı görün. Eğlence amaçlıdır, kişilik değerlendirmesi değildir."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Yükleniyor..."
   },
   "intro": {
-    "title": "Renk seçimi karıştırıcı",
+    "title": "Renk Testi",
     "subtitle": "Yedi renk seçimini karıştır ve sayımı gör",
     "step1": "Üç spektrum rengi seç",
     "step2": "Dört palet seç",

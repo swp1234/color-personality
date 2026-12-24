@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Pencampur pilihan warna | DopaBrain",
+    "page_title": "Tes Warna - Pilih 7 Kali dan Lihat Paletmu | DopaBrain",
     "description": "Pilih tiga warna dan empat palet, lalu lihat hitungan tujuh poin yang transparan. Hiburan, bukan penilaian kepribadian.",
-    "og_title": "Pencampur pilihan warna",
+    "og_title": "Tes Warna - Pilih 7 Kali dan Lihat Paletmu",
     "og_description": "Pilih tiga warna dan empat palet, lalu lihat hitungan tujuh poin yang transparan. Hiburan, bukan penilaian kepribadian.",
-    "twitter_title": "Pencampur pilihan warna",
+    "twitter_title": "Tes Warna - Pilih 7 Kali dan Lihat Paletmu",
     "twitter_description": "Pilih tiga warna dan empat palet, lalu lihat hitungan tujuh poin yang transparan. Hiburan, bukan penilaian kepribadian."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Memuat..."
   },
   "intro": {
-    "title": "Pencampur pilihan warna",
+    "title": "Tes Warna",
     "subtitle": "Campur tujuh pilihan dan lihat hitungannya",
     "step1": "Pilih tiga warna spektrum",
     "step2": "Pilih empat palet",

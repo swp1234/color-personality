@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Mezclador de elecciones de color | DopaBrain",
+    "page_title": "Test de colores - elige 7 veces y mira tu paleta | DopaBrain",
     "description": "Elige tres colores y cuatro paletas y revisa un recuento transparente de siete puntos. Entretenimiento, no una evaluación de personalidad.",
-    "og_title": "Mezclador de elecciones de color",
+    "og_title": "Test de colores - elige 7 veces y mira tu paleta",
     "og_description": "Elige tres colores y cuatro paletas y revisa un recuento transparente de siete puntos. Entretenimiento, no una evaluación de personalidad.",
-    "twitter_title": "Mezclador de elecciones de color",
+    "twitter_title": "Test de colores - elige 7 veces y mira tu paleta",
     "twitter_description": "Elige tres colores y cuatro paletas y revisa un recuento transparente de siete puntos. Entretenimiento, no una evaluación de personalidad."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Cargando..."
   },
   "intro": {
-    "title": "Mezclador de elecciones de color",
+    "title": "Test de colores",
     "subtitle": "Mezcla siete elecciones y revisa el recuento",
     "step1": "Elige tres colores del espectro",
     "step2": "Elige cuatro paletas",

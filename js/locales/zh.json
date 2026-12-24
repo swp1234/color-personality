@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "颜色选择混合器 | DopaBrain",
+    "page_title": "颜色测试 - 选7次，看看你的配色 | DopaBrain",
     "description": "选择三种颜色和四组色板，查看公开的七分统计。这是娱乐反思，不是人格评估。",
-    "og_title": "颜色选择混合器",
+    "og_title": "颜色测试 - 选7次，看看你的配色",
     "og_description": "选择三种颜色和四组色板，查看公开的七分统计。这是娱乐反思，不是人格评估。",
-    "twitter_title": "颜色选择混合器",
+    "twitter_title": "颜色测试 - 选7次，看看你的配色",
     "twitter_description": "选择三种颜色和四组色板，查看公开的七分统计。这是娱乐反思，不是人格评估。"
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "加载中..."
   },
   "intro": {
-    "title": "颜色选择混合器",
+    "title": "颜色测试",
     "subtitle": "完成七次颜色选择并查看统计",
     "step1": "从色谱选择三种颜色",
     "step2": "选择四组色板",

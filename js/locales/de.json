@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Farbwahl-Mixer | DopaBrain",
+    "page_title": "Farbtest - 7-mal wählen und deine Palette sehen | DopaBrain",
     "description": "Wähle drei Farben und vier Paletten und prüfe eine transparente Sieben-Punkte-Zählung. Unterhaltung, keine Persönlichkeitsbewertung.",
-    "og_title": "Farbwahl-Mixer",
+    "og_title": "Farbtest - 7-mal wählen und deine Palette sehen",
     "og_description": "Wähle drei Farben und vier Paletten und prüfe eine transparente Sieben-Punkte-Zählung. Unterhaltung, keine Persönlichkeitsbewertung.",
-    "twitter_title": "Farbwahl-Mixer",
+    "twitter_title": "Farbtest - 7-mal wählen und deine Palette sehen",
     "twitter_description": "Wähle drei Farben und vier Paletten und prüfe eine transparente Sieben-Punkte-Zählung. Unterhaltung, keine Persönlichkeitsbewertung."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Wird geladen..."
   },
   "intro": {
-    "title": "Farbwahl-Mixer",
+    "title": "Farbtest",
     "subtitle": "Sieben Farbwahlen mischen und zählen",
     "step1": "Drei Spektrumfarben wählen",
     "step2": "Vier Paletten wählen",

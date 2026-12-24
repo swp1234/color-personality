@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Mélangeur de choix de couleurs | DopaBrain",
+    "page_title": "Test des couleurs - 7 choix pour voir votre palette | DopaBrain",
     "description": "Choisissez trois couleurs et quatre palettes, puis consultez un décompte transparent de sept points. Divertissement, pas évaluation de personnalité.",
-    "og_title": "Mélangeur de choix de couleurs",
+    "og_title": "Test des couleurs - 7 choix pour voir votre palette",
     "og_description": "Choisissez trois couleurs et quatre palettes, puis consultez un décompte transparent de sept points. Divertissement, pas évaluation de personnalité.",
-    "twitter_title": "Mélangeur de choix de couleurs",
+    "twitter_title": "Test des couleurs - 7 choix pour voir votre palette",
     "twitter_description": "Choisissez trois couleurs et quatre palettes, puis consultez un décompte transparent de sept points. Divertissement, pas évaluation de personnalité."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Chargement..."
   },
   "intro": {
-    "title": "Mélangeur de choix de couleurs",
+    "title": "Test des couleurs",
     "subtitle": "Mélangez sept choix et voyez le décompte",
     "step1": "Choisir trois couleurs du spectre",
     "step2": "Choisir quatre palettes",

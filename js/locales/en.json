@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Color Choice Mixer | DopaBrain",
+    "page_title": "Color Test - Pick 7 Times and See Your Palette | DopaBrain",
     "description": "Choose three colors and four palettes, then review a transparent seven-point summary. Entertainment, not a personality assessment.",
-    "og_title": "Color Choice Mixer",
+    "og_title": "Color Test - Pick 7 Times and See Your Palette",
     "og_description": "Choose three colors and four palettes, then review a transparent seven-point summary. Entertainment, not a personality assessment.",
-    "twitter_title": "Color Choice Mixer",
+    "twitter_title": "Color Test - Pick 7 Times and See Your Palette",
     "twitter_description": "Choose three colors and four palettes, then review a transparent seven-point summary. Entertainment, not a personality assessment."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Loading..."
   },
   "intro": {
-    "title": "Color Choice Mixer",
+    "title": "Color Test",
     "subtitle": "Mix seven color choices and see the count",
     "step1": "Choose three spectrum colors",
     "step2": "Choose four palettes",
