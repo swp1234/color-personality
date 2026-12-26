@@ -26,7 +26,7 @@
     "retry": "Tekrar dene",
     "confirm": "Bu rengi seç",
     "next": "Kanıt sınırları olan renk rehberini oku",
-    "share": "Bu etkinliği paylaş"
+    "share": "Testi arkadaşlarına gönder"
   },
   "phase1": {
     "badge": "Ana Palet",
@@ -78,7 +78,7 @@
     "white": "Beyaz"
   },
   "share": {
-    "text": "Yedi renk seçimini karıştırın ve şeffaf sayımı görün.",
+    "text": "Yedi seçim, sana çekici gelen renk karışımını gösterir. Senin rengin hangisi?",
     "success": "Paylaşıldı",
     "error": "Paylaşım başarısız"
   },

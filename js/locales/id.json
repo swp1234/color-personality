@@ -26,7 +26,7 @@
     "retry": "Coba lagi",
     "confirm": "Pilih warna ini",
     "next": "Baca panduan warna dengan batas bukti",
-    "share": "Bagikan aktivitas ini"
+    "share": "Kirim tes ke teman"
   },
   "phase1": {
     "badge": "Palet Utama",
@@ -78,7 +78,7 @@
     "white": "Putih"
   },
   "share": {
-    "text": "Campur tujuh pilihan warna dan lihat hitungan transparan.",
+    "text": "Tujuh pilihan menunjukkan paduan warna yang kamu suka. Apa warnamu?",
     "success": "Dibagikan",
     "error": "Gagal membagikan"
   },

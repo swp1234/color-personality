@@ -26,7 +26,7 @@
     "retry": "Réessayer",
     "confirm": "Garder cette couleur",
     "next": "Lire le guide couleur avec ses limites",
-    "share": "Partager cette activité"
+    "share": "Envoyer le test à des amis"
   },
   "phase1": {
     "badge": "Palette Primaire",
@@ -78,7 +78,7 @@
     "white": "Blanc"
   },
   "share": {
-    "text": "Mélangez sept choix de couleurs et consultez le décompte transparent.",
+    "text": "Sept choix montrent le mélange de couleurs qui vous attire. Quelle est votre couleur ?",
     "success": "Partagé",
     "error": "Échec du partage"
   },

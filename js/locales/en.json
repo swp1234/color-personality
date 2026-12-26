@@ -26,7 +26,7 @@
     "retry": "Try again",
     "confirm": "Keep this color",
     "next": "Read the evidence-aware color guide",
-    "share": "Share this activity"
+    "share": "Send the test to friends"
   },
   "phase1": {
     "badge": "Primary Palette",
@@ -78,7 +78,7 @@
     "white": "White"
   },
   "share": {
-    "text": "Mix seven color choices and review the transparent count.",
+    "text": "Seven picks show the color mix you are drawn to. Which color is yours?",
     "success": "Shared",
     "error": "Sharing failed"
   },

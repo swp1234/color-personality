@@ -26,7 +26,7 @@
     "retry": "Nochmal",
     "confirm": "Diese Farbe wählen",
     "next": "Farbguide mit Evidenzgrenzen lesen",
-    "share": "Aktivität teilen"
+    "share": "Test an Freunde schicken"
   },
   "phase1": {
     "badge": "Primäre Palette",
@@ -78,7 +78,7 @@
     "white": "Weiß"
   },
   "share": {
-    "text": "Mische sieben Farbwahlen und prüfe die transparente Zählung.",
+    "text": "Sieben Entscheidungen zeigen, welche Farbmischung dich anzieht. Welche Farbe ist deine?",
     "success": "Geteilt",
     "error": "Teilen fehlgeschlagen"
   },

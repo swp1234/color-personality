@@ -26,7 +26,7 @@
     "retry": "Intentar de nuevo",
     "confirm": "Elegir este color",
     "next": "Leer la guía de color con sus límites",
-    "share": "Compartir esta actividad"
+    "share": "Enviar el test a amigos"
   },
   "phase1": {
     "badge": "Paleta Primaria",
@@ -78,7 +78,7 @@
     "white": "Blanco"
   },
   "share": {
-    "text": "Mezcla siete elecciones de color y revisa el recuento transparente.",
+    "text": "Siete elecciones muestran la mezcla de colores que te atrae. ¿Cuál es tu color?",
     "success": "Compartido",
     "error": "No se pudo compartir"
   },
